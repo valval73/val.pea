@@ -1,8 +1,8 @@
 {
-"date": "2026-11-23",
-"scope": 391,
+"date": "2026-11-30",
+"scope": 392,
 "compared": 104,
-"ok": 96,
+"ok": 95,
 "res": {
 "0A2LL": {
 "status": "societe introuvable"
@@ -673,18 +673,8 @@
 "status": "SEC inaccessible depuis GitHub"
 },
 "COVIVIO": {
-"status": "compare",
-"lei": "969500P8M3W2XX376054",
-"entity": "COVIVIO",
-"period_end": "2025-12-31",
-"checked": [
-"resultat net 2025",
-"resultat net 2024"
-],
-"issues": [],
-"roic_officiel": 5.3,
-"cash_apres_loyers": null,
-"histo_10a": null
+"status": "aucun rapport lisible",
+"lei": "969500P8M3W2XX376054"
 },
 "CRL": {
 "status": "compare",
@@ -712,8 +702,25 @@
 "status": "societe introuvable"
 },
 "CTTLS": {
-"status": "aucun rapport lisible",
-"lei": "529900G4A1IKOKC22K56"
+"status": "compare",
+"lei": "529900G4A1IKOKC22K56",
+"entity": "CTT - CORREIOS DE PORTUGAL S.A.",
+"period_end": "2025-12-31",
+"checked": [
+"CA 2025",
+"CA 2024",
+"resultat net 2025",
+"resultat net 2024",
+"ROIC 2025",
+"cash apres loyers 2025"
+],
+"issues": [
+"CA 2025 officiel 1 129 M contre Yahoo 1 232 M",
+"CA 2024 officiel 966 M contre Yahoo 1 064 M"
+],
+"roic_officiel": 35.1,
+"cash_apres_loyers": 136,
+"histo_10a": null
 },
 "CVLT": {
 "status": "SEC inaccessible depuis GitHub"
@@ -847,7 +854,21 @@
 "histo_10a": null
 },
 "EGLLS": {
-"status": "societe introuvable"
+"status": "compare",
+"lei": "549300L6RR1203WN9F57",
+"entity": "MOTA - ENGIL, SGPS S.A.",
+"period_end": "2025-12-31",
+"checked": [
+"CA 2025",
+"CA 2024",
+"resultat net 2025",
+"resultat net 2024",
+"cash apres loyers 2025"
+],
+"issues": [],
+"roic_officiel": null,
+"cash_apres_loyers": 354,
+"histo_10a": null
 },
 "EINDE": {
 "status": "aucun rapport lisible",
@@ -1115,8 +1136,19 @@
 "status": "SEC inaccessible depuis GitHub"
 },
 "GOFOREHE": {
-"status": "aucun rapport lisible",
-"lei": "743700JIW1LAUZDH9012"
+"status": "compare",
+"lei": "743700JIW1LAUZDH9012",
+"entity": "Gofore Oyj",
+"period_end": "2025-12-31",
+"checked": [
+"resultat net 2025",
+"resultat net 2024",
+"cash apres loyers 2025"
+],
+"issues": [],
+"roic_officiel": null,
+"cash_apres_loyers": 199,
+"histo_10a": null
 },
 "GOOGL": {
 "status": "SEC inaccessible depuis GitHub"
@@ -1190,21 +1222,8 @@
 "status": "SEC inaccessible depuis GitHub"
 },
 "HARVIAHE": {
-"status": "compare",
-"lei": "7437002ULTBOWQQOXL69",
-"entity": "Harvia Oyj",
-"period_end": "2025-12-31",
-"checked": [
-"CA 2025",
-"CA 2024",
-"resultat net 2025",
-"resultat net 2024",
-"ROIC 2025"
-],
-"issues": [],
-"roic_officiel": 16.0,
-"cash_apres_loyers": null,
-"histo_10a": null
+"status": "aucun rapport lisible",
+"lei": "7437002ULTBOWQQOXL69"
 },
 "HEI": {
 "status": "SEC inaccessible depuis GitHub"
@@ -1318,9 +1337,6 @@
 "roic_officiel": null,
 "cash_apres_loyers": null,
 "histo_10a": null
-},
-"IESC": {
-"status": "SEC inaccessible depuis GitHub"
 },
 "IHG": {
 "status": "SEC inaccessible depuis GitHub"
@@ -1513,19 +1529,8 @@
 "status": "societe introuvable"
 },
 "KRXIR": {
-"status": "compare",
-"lei": "635400HM7V74SUB9OG75",
-"entity": "Kingspan Group plc",
-"period_end": "2022-12-31",
-"checked": [
-"CA 2022",
-"resultat net 2022",
-"ROIC 2022"
-],
-"issues": [],
-"roic_officiel": 12.3,
-"cash_apres_loyers": null,
-"histo_10a": null
+"status": "aucun rapport lisible",
+"lei": "635400HM7V74SUB9OG75"
 },
 "KSB3": {
 "status": "societe introuvable"
@@ -1588,8 +1593,19 @@
 "status": "SEC inaccessible depuis GitHub"
 },
 "LOG": {
-"status": "aucun rapport lisible",
-"lei": "9598000ANNAL42UJ7X28"
+"status": "compare",
+"lei": "9598000ANNAL42UJ7X28",
+"entity": "LOGISTA INTEGRAL SA",
+"period_end": "2026-09-30",
+"checked": [
+"CA 2026",
+"resultat net 2026",
+"cash apres loyers 2026"
+],
+"issues": [],
+"roic_officiel": null,
+"cash_apres_loyers": 133,
+"histo_10a": null
 },
 "LOTB": {
 "status": "compare",
@@ -1640,20 +1656,8 @@
 "status": "SEC inaccessible depuis GitHub"
 },
 "MAIREMI": {
-"status": "compare",
-"lei": "815600D85A61200A1B83",
-"entity": "MAIRE S.P.A.",
-"period_end": "2025-12-31",
-"checked": [
-"CA 2025",
-"CA 2024",
-"resultat net 2025",
-"resultat net 2024"
-],
-"issues": [],
-"roic_officiel": null,
-"cash_apres_loyers": null,
-"histo_10a": null
+"status": "aucun rapport lisible",
+"lei": "815600D85A61200A1B83"
 },
 "MANH": {
 "status": "SEC inaccessible depuis GitHub"
@@ -1717,8 +1721,21 @@
 "status": "SEC inaccessible depuis GitHub"
 },
 "MONC": {
-"status": "aucun rapport lisible",
-"lei": "815600EBD7FB00525B20"
+"status": "compare",
+"lei": "815600EBD7FB00525B20",
+"entity": "MONCLER S.P.A.",
+"period_end": "2025-12-31",
+"checked": [
+"CA 2025",
+"CA 2024",
+"resultat net 2025",
+"resultat net 2024",
+"cash apres loyers 2025"
+],
+"issues": [],
+"roic_officiel": null,
+"cash_apres_loyers": 80,
+"histo_10a": null
 },
 "MORN": {
 "status": "SEC inaccessible depuis GitHub"
@@ -1829,8 +1846,22 @@
 "histo_10a": null
 },
 "NORCOOL": {
-"status": "aucun rapport lisible",
-"lei": "635400VFBLRSFRXLGQ03"
+"status": "compare",
+"lei": "635400VFBLRSFRXLGQ03",
+"entity": "Norconsult ASA",
+"period_end": "2025-12-31",
+"checked": [
+"CA 2025",
+"CA 2024",
+"resultat net 2025",
+"resultat net 2024",
+"ROIC 2025",
+"cash apres loyers 2025"
+],
+"issues": [],
+"roic_officiel": 30.1,
+"cash_apres_loyers": 90,
+"histo_10a": null
 },
 "NOVO": {
 "status": "compare",
@@ -2023,6 +2054,9 @@
 "POWL": {
 "status": "SEC inaccessible depuis GitHub"
 },
+"PTC": {
+"status": "SEC inaccessible depuis GitHub"
+},
 "PUB": {
 "status": "compare",
 "lei": "2138004KW8BV57III342",
@@ -2130,21 +2164,8 @@
 "status": "SEC inaccessible depuis GitHub"
 },
 "RMS": {
-"status": "compare",
-"lei": "969500Y4IJGHJE2MTJ13",
-"entity": "HERMES INTERNATIONAL",
-"period_end": "2026-12-31",
-"checked": [
-"CA 2025",
-"CA 2024",
-"resultat net 2025",
-"resultat net 2024",
-"ROIC 2025"
-],
-"issues": [],
-"roic_officiel": 74.3,
-"cash_apres_loyers": null,
-"histo_10a": null
+"status": "aucun rapport lisible",
+"lei": "969500Y4IJGHJE2MTJ13"
 },
 "ROL": {
 "status": "SEC inaccessible depuis GitHub"
@@ -2176,8 +2197,20 @@
 "status": "societe introuvable"
 },
 "SAF": {
-"status": "aucun rapport lisible",
-"lei": "969500UIC89GT3UL7L24"
+"status": "compare",
+"lei": "969500UIC89GT3UL7L24",
+"entity": "SAFRAN",
+"period_end": "2025-12-31",
+"checked": [
+"CA 2025",
+"CA 2024",
+"resultat net 2025",
+"resultat net 2024"
+],
+"issues": [],
+"roic_officiel": null,
+"cash_apres_loyers": null,
+"histo_10a": null
 },
 "SANM": {
 "status": "SEC inaccessible depuis GitHub"
@@ -2230,20 +2263,8 @@
 "status": "societe introuvable"
 },
 "SHOWA": {
-"status": "compare",
-"lei": "259400HA8L5O5KQEIV88",
-"entity": "SHOPER SPÓŁKA AKCYJNA",
-"period_end": "2023-12-31",
-"checked": [
-"CA 2023",
-"CA 2022",
-"resultat net 2023",
-"resultat net 2022"
-],
-"issues": [],
-"roic_officiel": null,
-"cash_apres_loyers": null,
-"histo_10a": null
+"status": "aucun rapport lisible",
+"lei": "259400HA8L5O5KQEIV88"
 },
 "SILEXST": {
 "status": "societe introuvable"
@@ -2491,17 +2512,8 @@
 "status": "SEC inaccessible depuis GitHub"
 },
 "VK": {
-"status": "compare",
-"lei": "969500P2Q1B47H4MCJ34",
-"entity": "VALLOUREC",
-"period_end": "2024-12-31",
-"checked": [
-"ROIC 2024"
-],
-"issues": [],
-"roic_officiel": 19.8,
-"cash_apres_loyers": null,
-"histo_10a": null
+"status": "aucun rapport lisible",
+"lei": "969500P2Q1B47H4MCJ34"
 },
 "VLTO": {
 "status": "SEC inaccessible depuis GitHub"
@@ -2558,6 +2570,9 @@
 "status": "SEC inaccessible depuis GitHub"
 },
 "WTS": {
+"status": "SEC inaccessible depuis GitHub"
+},
+"WWD": {
 "status": "SEC inaccessible depuis GitHub"
 },
 "YRMMI": {
