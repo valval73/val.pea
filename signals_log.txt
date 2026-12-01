@@ -1,1 +1,2 @@
-bilan : {'photos': 2, 'evaluees': 0, 'achat_bat_etf': 0, 'filtre_bat_etf': 0}
+photo du mois enregistree : 75 en zone, 353 dans le filtre
+bilan : {'photos': 3, 'evaluees': 0, 'achat_bat_etf': 0, 'filtre_bat_etf': 0}
