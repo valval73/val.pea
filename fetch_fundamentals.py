@@ -685,6 +685,32 @@ def growth_yahoo(cagr, nig):
     m = sum(gs) / len(gs)
     return min(m, cagr) if cagr is not None else m
 
+def growth_recent(res, info):
+    """03/12/2026 (decision de Val, screener « en beton ») : la croissance d'une
+    moyenne 4 ans peut ne plus exister (cas Evolution : +12 %/an sur 4 ans mais
+    +0,2 % en 2025 ; Deckers : 14,7 %/an mais objectif abaisse a ~4 %). On
+    retient donc la PLUS BASSE de : moyenne 4 ans, derniere annee publiee,
+    dernier trimestre sur un an (Yahoo revenueGrowth). Plancher 0 applique
+    ensuite par l'appelant."""
+    out = []
+    try:
+        r = [float(x) for x in str(res.get('revh') or '').split('|') if x not in ('', 'None')]
+        if len(r) >= 2 and r[1] > 0:
+            out.append((r[0] / r[1] - 1) * 100)
+    except ValueError:
+        pass
+    q = (info or {}).get('revenueGrowth')
+    if isinstance(q, (int, float)):
+        out.append(q * 100)
+    return min(out) if out else None
+
+def growth_floor(g, res, info):
+    """Applique growth_recent : jamais plus que la croissance recente."""
+    gr = growth_recent(res, info)
+    if g is None:
+        return gr
+    return g if gr is None else min(g, gr)
+
 def qarp_value(eps_fwd, eps_ttm, cagr, nig, roic_pct, g1_override=None, r=None, g2=None):
     # 22/11/2026 : g2 = croissance d'arrivee et perpetuelle (2,5 % par defaut).
     # Le scenario de rupture d'un moat en erosion utilise g1 = -5 %, g2 = 0.
@@ -1349,9 +1375,9 @@ def fetch_one(ticker, yf_sym, sector):
             result['qok'] = not parts
             result['qwhy'] = ', '.join(parts)
         else:
-            _g = growth_yahoo(result.get('cagr'), result.get('nig'))
+            _g = growth_floor(growth_yahoo(result.get('cagr'), result.get('nig')), result, info)
             result['gused'] = round(_g, 1) if _g is not None else None
-            result['gsrc'] = 'yahoo (4 ans publies)'
+            result['gsrc'] = 'yahoo (plus basse : 4 ans / derniere annee / dernier trimestre)'
         # Valeur "limite" (05/10/2026, cas Vinci : croissance 2,6 % pour une
         # barre a 3 %) : un SEUL critere en echec -> reste hors filtre, mais
         # signalee "a surveiller" au lieu d'etre ignoree.
@@ -1437,7 +1463,7 @@ def fetch_one(ticker, yf_sym, sector):
             # 09/10/2026 : croissance utilisee dans le calcul (voir effective_growth)
             g_c = g_in if off else None
             if g_c is None:
-                g_c = growth_yahoo(result.get('cagr'), result.get('nig')) or 0.0
+                g_c = growth_floor(growth_yahoo(result.get('cagr'), result.get('nig')), result, info) or 0.0
             g_c, g_cap = effective_growth(max(0.0, g_c), roic_v, (MOAT.get(ticker) or (None,))[0], bool(off))
             # 22/11/2026 (decision de Val) : moat en erosion -> on ne prolonge pas
             # la croissance passee : la valeur centrale retient la MOITIE de la
