@@ -19,6 +19,10 @@ PARIS = pytz.timezone('Europe/Paris')
 
 from tickers import YF_MAP, NON_EUR, PROMUS, check_coverage, purge_data_js
 try:
+    C10 = json.load(open('controle_10ans.json', encoding='utf-8')).get('res', {})
+except Exception:
+    C10 = {}
+try:
     from official_growth import OFFICIAL_GROWTH
 except Exception:
     OFFICIAL_GROWTH = {}
@@ -1449,6 +1453,21 @@ def fetch_one(ticker, yf_sym, sector):
                 result['qwhy'] = 'exception expiree le ' + _until + ' : ' + result.get('qwhy', '')
         if pio is not None and pio <= 4:
             result['alarm'] = f'Piotroski {pio}/9'
+        # 03/12/2026 (decision de Val) : controle de la qualite sur 10 ans (Baggr).
+        # Yahoo ne donne que 4 ans ; une qualite qui ne tient pas sur 10 ans sort
+        # du filtre, sans exception. 'court' (< 10 ans de comptes) : jugee sur
+        # la periode disponible, signalee. ROIC - WACC sur 10 ans affiche comme marqueur.
+        _c10 = C10.get(ticker)
+        if _c10:
+            result['c10'] = _c10['v']
+            if _c10.get('spread') is not None:
+                result['spread10'] = _c10['spread']
+            if _c10['v'] == 'ko':
+                result['qok'] = False
+                result['near'] = False
+                result['qwhy'] = ('10 ans : ' + _c10['why'] + (', ' + result['qwhy'] if result.get('qwhy') else ''))
+            elif _c10['v'] in ('court', 'verif'):
+                result['c10why'] = _c10['why']
         # Etape 2 : juste prix ajuste a la qualite pour les valeurs du filtre
         if kind in ('Banque', 'Fonciere') and (result.get('qok') or result.get('near')) and result.get('price', 0) > 0:
             result.update(value_bank_re(kind, info, result, UNCERTAINTY.get(ticker) or 'elevee'))
@@ -1809,6 +1828,9 @@ def set_quality_fields(block, data):
         block = _set_field(block, 'mtraj', txt(data.get('mtraj')))
         block = _set_field(block, 'mtrajw', txt(data.get('mtrajw')))
     block = _set_field(block, 'gused', num(data.get('gused')))
+    block = _set_field(block, 'c10', txt(data.get('c10')))
+    block = _set_field(block, 'c10why', txt(data.get('c10why')))
+    block = _set_field(block, 'spread10', num(data.get('spread10')))
     block = _set_field(block, 'place', txt(data.get('place')))
     for k in ('regu', 'regn', 'nregu', 'vpess', 'vopt'):
         block = _set_field(block, k, num(data.get(k)))
