@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "source": "Baggr, screener filtre ROIC 10A >= 15 %, CA 10A >= 3 %/an, dette nette/EBITDA <= 2,5 ; actions éligibles PEA",
+ "source": "Baggr, screener filtre ROIC 10A >= 15 %, CA 10A >= 3 %/an, dette nette/EBITDA <= 2,5 ; actions éligibles PEA ; compte-titres (Etats-Unis, Suisse) ajoute le 04/12/2026",
  "res": {
   "OR": {
    "v": "ok",
@@ -780,6 +780,765 @@
   "RY4CDE": {
    "v": "ok",
    "why": ""
+  },
+  "MA": {
+   "v": "ok",
+   "why": ""
+  },
+  "ABNB": {
+   "v": "court",
+   "why": "moins de 10 ans de comptes sur Baggr : jugée sur la période disponible",
+   "spread": 62.4
+  },
+  "ADBE": {
+   "v": "ok",
+   "why": ""
+  },
+  "ADP2": {
+   "v": "ok",
+   "why": ""
+  },
+  "AVGO": {
+   "v": "ko",
+   "why": "ROIC 10 ans 13,3 % (< 15 %)",
+   "spread": 5.6
+  },
+  "CDNS": {
+   "v": "ok",
+   "why": ""
+  },
+  "CHKP": {
+   "v": "ok",
+   "why": "",
+   "spread": 39.1
+  },
+  "COST": {
+   "v": "ok",
+   "why": ""
+  },
+  "CSCO": {
+   "v": "ok",
+   "why": ""
+  },
+  "CTAS": {
+   "v": "ok",
+   "why": ""
+  },
+  "EBAY": {
+   "v": "ok",
+   "why": ""
+  },
+  "EXEL": {
+   "v": "ko",
+   "why": "ROIC 10 ans 11,4 % (< 15 %)",
+   "spread": 2.7
+  },
+  "FAST": {
+   "v": "ok",
+   "why": ""
+  },
+  "FFIV": {
+   "v": "ok",
+   "why": ""
+  },
+  "IDXX": {
+   "v": "ok",
+   "why": ""
+  },
+  "INCY": {
+   "v": "ok",
+   "why": ""
+  },
+  "JKHY": {
+   "v": "ok",
+   "why": ""
+  },
+  "KLAC": {
+   "v": "ok",
+   "why": ""
+  },
+  "KSPI": {
+   "v": "ok",
+   "why": ""
+  },
+  "LECO": {
+   "v": "ok",
+   "why": ""
+  },
+  "LRCX": {
+   "v": "ok",
+   "why": ""
+  },
+  "MANH": {
+   "v": "ok",
+   "why": ""
+  },
+  "MELI": {
+   "v": "ko",
+   "why": "ROIC 10 ans 12,4 % (< 15 %)",
+   "spread": 1.4
+  },
+  "META": {
+   "v": "ok",
+   "why": ""
+  },
+  "MNST": {
+   "v": "ok",
+   "why": ""
+  },
+  "NFLX": {
+   "v": "ok",
+   "why": ""
+  },
+  "NVDA": {
+   "v": "ok",
+   "why": ""
+  },
+  "PAYX": {
+   "v": "ok",
+   "why": ""
+  },
+  "PDD": {
+   "v": "court",
+   "why": "moins de 10 ans de comptes sur Baggr : jugée sur la période disponible"
+  },
+  "REGN": {
+   "v": "ok",
+   "why": ""
+  },
+  "ROST": {
+   "v": "ok",
+   "why": ""
+  },
+  "STRL": {
+   "v": "ok",
+   "why": ""
+  },
+  "TXRH": {
+   "v": "ok",
+   "why": ""
+  },
+  "ULTA": {
+   "v": "ok",
+   "why": ""
+  },
+  "UTHR": {
+   "v": "ok",
+   "why": ""
+  },
+  "VRSK": {
+   "v": "ok",
+   "why": ""
+  },
+  "AIT": {
+   "v": "ko",
+   "why": "ROIC 10 ans 14,7 % (< 15 %)",
+   "spread": 7.1
+  },
+  "ANET": {
+   "v": "ok",
+   "why": ""
+  },
+  "APH": {
+   "v": "ok",
+   "why": ""
+  },
+  "CL": {
+   "v": "ok",
+   "why": ""
+  },
+  "CMG": {
+   "v": "ok",
+   "why": ""
+  },
+  "DCI": {
+   "v": "ok",
+   "why": ""
+  },
+  "DECK": {
+   "v": "ok",
+   "why": "",
+   "spread": 48.5
+  },
+  "DELL": {
+   "v": "ko",
+   "why": "ROIC 10 ans 14,9 % (< 15 %)",
+   "spread": 8.8
+  },
+  "EME": {
+   "v": "ok",
+   "why": ""
+  },
+  "FIX": {
+   "v": "ok",
+   "why": ""
+  },
+  "GRMN": {
+   "v": "ok",
+   "why": ""
+  },
+  "GWW": {
+   "v": "ok",
+   "why": ""
+  },
+  "HAL": {
+   "v": "ko",
+   "why": "ROIC 10 ans 4,7 % (< 15 %), croissance CA 10 ans 2,9 %/an (< 3 %)",
+   "spread": -4.9
+  },
+  "HSY": {
+   "v": "ok",
+   "why": ""
+  },
+  "HUBB": {
+   "v": "ko",
+   "why": "ROIC 10 ans 14,7 % (< 15 %)",
+   "spread": 7.0
+  },
+  "ITT": {
+   "v": "ok",
+   "why": ""
+  },
+  "MRK": {
+   "v": "ko",
+   "why": "ROIC 10 ans 14,7 % (< 15 %)",
+   "spread": 9.7
+  },
+  "PAYC": {
+   "v": "ok",
+   "why": ""
+  },
+  "RL": {
+   "v": "ko",
+   "why": "croissance CA 10 ans 1,7 %/an (< 3 %)",
+   "spread": 12.7
+  },
+  "RMD": {
+   "v": "ok",
+   "why": ""
+  },
+  "ROL": {
+   "v": "ok",
+   "why": ""
+  },
+  "SCCO": {
+   "v": "ok",
+   "why": ""
+  },
+  "TJX": {
+   "v": "ok",
+   "why": ""
+  },
+  "TPR": {
+   "v": "ok",
+   "why": ""
+  },
+  "ULS": {
+   "v": "court",
+   "why": "moins de 10 ans de comptes sur Baggr : jugée sur la période disponible"
+  },
+  "VLTO": {
+   "v": "court",
+   "why": "moins de 10 ans de comptes sur Baggr : jugée sur la période disponible",
+   "spread": 17.3
+  },
+  "WTS": {
+   "v": "ko",
+   "why": "ROIC 10 ans 14,97 % (< 15 %)",
+   "spread": 7.3
+  },
+  "ABBNSW": {
+   "v": "ko",
+   "why": "ROIC 10 ans 14,8 % (< 15 %), croissance CA 10 ans 0,8 %/an (< 3 %)",
+   "spread": 9.1
+  },
+  "ABEV": {
+   "v": "nd",
+   "why": "non trouvée sur Baggr (cotation différente)"
+  },
+  "ACN": {
+   "v": "ok",
+   "why": "",
+   "spread": 39.9
+  },
+  "ALLE": {
+   "v": "ok",
+   "why": ""
+  },
+  "AME": {
+   "v": "ko",
+   "why": "ROIC 10 ans 12,5 % (< 15 %)",
+   "spread": 4.2
+  },
+  "ANF": {
+   "v": "ok",
+   "why": ""
+  },
+  "ARM": {
+   "v": "court",
+   "why": "moins de 10 ans de comptes sur Baggr : jugée sur la période disponible",
+   "spread": -5.2
+  },
+  "AZN": {
+   "v": "ko",
+   "why": "ROIC 10 ans 11,2 % (< 15 %)",
+   "spread": 5.9
+  },
+  "BHP": {
+   "v": "ok",
+   "why": "",
+   "spread": 13.6
+  },
+  "BKNG": {
+   "v": "verif",
+   "why": "ROIC 10 ans non calculable chez Baggr (capitaux propres négatifs, rachats massifs) : contrôle à la main"
+  },
+  "BKR": {
+   "v": "ko",
+   "why": "ROIC 10 ans -2,6 % (< 15 %)",
+   "spread": -10.0
+  },
+  "BOX": {
+   "v": "court",
+   "why": "moins de 10 ans de comptes sur Baggr : jugée sur la période disponible"
+  },
+  "BR": {
+   "v": "ok",
+   "why": ""
+  },
+  "CHD": {
+   "v": "ko",
+   "why": "ROIC 10 ans 14,1 % (< 15 %)",
+   "spread": 9.4
+  },
+  "CHE": {
+   "v": "ok",
+   "why": ""
+  },
+  "CIG": {
+   "v": "nd",
+   "why": "non trouvée sur Baggr (cotation différente)"
+  },
+  "CNM": {
+   "v": "court",
+   "why": "moins de 10 ans de comptes sur Baggr : jugée sur la période disponible",
+   "spread": 3.4
+  },
+  "CVLT": {
+   "v": "ok",
+   "why": ""
+  },
+  "CW": {
+   "v": "ko",
+   "why": "ROIC 10 ans 12,5 % (< 15 %)",
+   "spread": 4.1
+  },
+  "DOCS": {
+   "v": "court",
+   "why": "moins de 10 ans de comptes sur Baggr : jugée sur la période disponible",
+   "spread": 38.0
+  },
+  "DSGX": {
+   "v": "nd",
+   "why": "non trouvée sur Baggr (cotation différente)"
+  },
+  "EAT": {
+   "v": "ok",
+   "why": ""
+  },
+  "EPAM": {
+   "v": "ok",
+   "why": ""
+  },
+  "ETN": {
+   "v": "ko",
+   "why": "ROIC 10 ans 12,1 % (< 15 %)",
+   "spread": 4.0
+  },
+  "EXLS": {
+   "v": "ok",
+   "why": ""
+  },
+  "FOX": {
+   "v": "nd",
+   "why": "non trouvée sur Baggr (cotation différente)"
+  },
+  "FSS": {
+   "v": "ko",
+   "why": "ROIC 10 ans 12,9 % (< 15 %)",
+   "spread": 4.5
+  },
+  "FTI": {
+   "v": "ko",
+   "why": "ROIC 10 ans 5,0 % (< 15 %), croissance CA 10 ans -2,5 %/an (< 3 %)",
+   "spread": -3.8
+  },
+  "FTNT": {
+   "v": "verif",
+   "why": "ROIC 10 ans non calculable chez Baggr (capitaux propres négatifs, rachats massifs) : contrôle à la main"
+  },
+  "G": {
+   "v": "nd",
+   "why": "non trouvée sur Baggr (cotation différente)"
+  },
+  "GD": {
+   "v": "ok",
+   "why": ""
+  },
+  "GE": {
+   "v": "ko",
+   "why": "ROIC 10 ans 6,3 % (< 15 %), croissance CA 10 ans -8,3 %/an (< 3 %)",
+   "spread": -0.8
+  },
+  "GEHC": {
+   "v": "court",
+   "why": "moins de 10 ans de comptes sur Baggr : jugée sur la période disponible",
+   "spread": 3.8
+  },
+  "GIB": {
+   "v": "nd",
+   "why": "non trouvée sur Baggr (cotation différente)"
+  },
+  "HAFN": {
+   "v": "nd",
+   "why": "non trouvée sur Baggr (cotation différente)"
+  },
+  "HONA": {
+   "v": "court",
+   "why": "moins de 10 ans de comptes sur Baggr : jugée sur la période disponible"
+  },
+  "HRB": {
+   "v": "ko",
+   "why": "croissance CA 10 ans 2,7 %/an (< 3 %)",
+   "spread": 100.8
+  },
+  "HWM": {
+   "v": "ko",
+   "why": "ROIC 10 ans 9,7 % (< 15 %), croissance CA 10 ans -2,4 %/an (< 3 %)",
+   "spread": 1.5
+  },
+  "IDCC": {
+   "v": "ok",
+   "why": ""
+  },
+  "IHG": {
+   "v": "ko",
+   "why": "ROIC 10 ans -9,1 % (< 15 %), dette nette/EBITDA 2,9 (> 2,5)",
+   "spread": -17.1
+  },
+  "INFY": {
+   "v": "ok",
+   "why": "",
+   "spread": 45.2
+  },
+  "INTU": {
+   "v": "ok",
+   "why": ""
+  },
+  "LAUR": {
+   "v": "ko",
+   "why": "ROIC 10 ans 8,2 % (< 15 %), croissance CA 10 ans -7,8 %/an (< 3 %)",
+   "spread": 1.2
+  },
+  "LDOS": {
+   "v": "ko",
+   "why": "ROIC 10 ans 10,6 % (< 15 %)",
+   "spread": 3.0
+  },
+  "LMT": {
+   "v": "ok",
+   "why": ""
+  },
+  "LNTH": {
+   "v": "ok",
+   "why": ""
+  },
+  "LYV": {
+   "v": "ok",
+   "why": ""
+  },
+  "MSA": {
+   "v": "ko",
+   "why": "ROIC 10 ans 12,1 % (< 15 %)",
+   "spread": 4.1
+  },
+  "MSI": {
+   "v": "ok",
+   "why": ""
+  },
+  "NTES": {
+   "v": "nd",
+   "why": "non trouvée sur Baggr (cotation différente)"
+  },
+  "NVS": {
+   "v": "nd",
+   "why": "non trouvée sur Baggr (cotation différente)"
+  },
+  "NXT": {
+   "v": "court",
+   "why": "moins de 10 ans de comptes sur Baggr : jugée sur la période disponible",
+   "spread": -3.2
+  },
+  "NYT": {
+   "v": "ok",
+   "why": ""
+  },
+  "PANW": {
+   "v": "ko",
+   "why": "ROIC 10 ans -14,3 % (< 15 %)",
+   "spread": -22.3
+  },
+  "PCTY": {
+   "v": "ok",
+   "why": ""
+  },
+  "PH": {
+   "v": "ko",
+   "why": "ROIC 10 ans 14,98 % (< 15 %)",
+   "spread": 5.9
+  },
+  "POWL": {
+   "v": "verif",
+   "why": "ROIC 10 ans non calculable chez Baggr (capitaux propres négatifs, rachats massifs) : contrôle à la main"
+  },
+  "QLYS": {
+   "v": "ok",
+   "why": ""
+  },
+  "RELX": {
+   "v": "nd",
+   "why": "non trouvée sur Baggr (cotation différente)"
+  },
+  "RMBS": {
+   "v": "ko",
+   "why": "ROIC 10 ans 7,8 % (< 15 %)",
+   "spread": -0.0
+  },
+  "SFM": {
+   "v": "ok",
+   "why": ""
+  },
+  "SGHC": {
+   "v": "court",
+   "why": "moins de 10 ans de comptes sur Baggr : jugée sur la période disponible",
+   "spread": -15.3
+  },
+  "SLB": {
+   "v": "ko",
+   "why": "ROIC 10 ans 11,3 % (< 15 %), croissance CA 10 ans 2,6 %/an (< 3 %)",
+   "spread": 2.2
+  },
+  "SSD": {
+   "v": "ok",
+   "why": ""
+  },
+  "STX": {
+   "v": "ko",
+   "why": "croissance CA 10 ans 2,3 %/an (< 3 %)",
+   "spread": 24.2
+  },
+  "THC": {
+   "v": "ko",
+   "why": "ROIC 10 ans 12,4 % (< 15 %), croissance CA 10 ans 1,1 %/an (< 3 %)",
+   "spread": 5.2
+  },
+  "TT": {
+   "v": "ok",
+   "why": "",
+   "spread": 10.3
+  },
+  "TTEK": {
+   "v": "ok",
+   "why": ""
+  },
+  "UNH": {
+   "v": "grille",
+   "why": "assurance, courtage ou bourse : ROIC peu pertinent, grille dédiée"
+  },
+  "VRSN": {
+   "v": "verif",
+   "why": "ROIC 10 ans non calculable chez Baggr (capitaux propres négatifs, rachats massifs) : contrôle à la main"
+  },
+  "VRT": {
+   "v": "court",
+   "why": "moins de 10 ans de comptes sur Baggr : jugée sur la période disponible"
+  },
+  "WFRD": {
+   "v": "ko",
+   "why": "ROIC 10 ans -8,3 % (< 15 %), croissance CA 10 ans -3,0 %/an (< 3 %)",
+   "spread": -19.6
+  },
+  "WMT": {
+   "v": "ko",
+   "why": "ROIC 10 ans 13,8 % (< 15 %)",
+   "spread": 8.9
+  },
+  "WSE": {
+   "v": "ko",
+   "why": "ROIC 10 ans -2,3 % (< 15 %)"
+  },
+  "ABBNESW": {
+   "v": "nd",
+   "why": "non trouvée sur Baggr (cotation différente)"
+  },
+  "ACLNSW": {
+   "v": "court",
+   "why": "moins de 10 ans de comptes sur Baggr : jugée sur la période disponible",
+   "spread": 33.9
+  },
+  "ALSNSW": {
+   "v": "ok",
+   "why": ""
+  },
+  "ARYNSW": {
+   "v": "ko",
+   "why": "ROIC 10 ans 0,5 % (< 15 %), croissance CA 10 ans -5,5 %/an (< 3 %)",
+   "spread": -8.0
+  },
+  "BCHNSW": {
+   "v": "ok",
+   "why": ""
+  },
+  "BRKNSW": {
+   "v": "ok",
+   "why": ""
+  },
+  "CFRSW": {
+   "v": "ok",
+   "why": ""
+  },
+  "EMMNSW": {
+   "v": "ko",
+   "why": "ROIC 10 ans 12,4 % (< 15 %)",
+   "spread": 7.0
+  },
+  "SCMNSW": {
+   "v": "ko",
+   "why": "ROIC 10 ans 13,4 % (< 15 %), croissance CA 10 ans 2,4 %/an (< 3 %)",
+   "spread": 8.6
+  },
+  "SUNSW": {
+   "v": "ko",
+   "why": "ROIC 10 ans 10,8 % (< 15 %), croissance CA 10 ans 1,6 %/an (< 3 %)",
+   "spread": 3.3
+  },
+  "TEMNSW": {
+   "v": "ok",
+   "why": ""
+  },
+  "ADSK": {
+   "v": "verif",
+   "why": "ROIC 10 ans non calculable chez Baggr (capitaux propres négatifs, rachats massifs) : contrôle à la main"
+  },
+  "EXPE": {
+   "v": "ko",
+   "why": "ROIC 10 ans 10,4 % (< 15 %)",
+   "spread": 2.2
+  },
+  "MEDP": {
+   "v": "ok",
+   "why": ""
+  },
+  "GDDY": {
+   "v": "ko",
+   "why": "ROIC 10 ans 14,2 % (< 15 %)",
+   "spread": 7.5
+  },
+  "IT": {
+   "v": "ok",
+   "why": ""
+  },
+  "MCK": {
+   "v": "verif",
+   "why": "ROIC 10 ans non calculable chez Baggr (capitaux propres négatifs, rachats massifs) : contrôle à la main"
+  },
+  "CAH": {
+   "v": "ok",
+   "why": ""
+  },
+  "FTDR": {
+   "v": "ok",
+   "why": ""
+  },
+  "PYPL": {
+   "v": "ok",
+   "why": ""
+  },
+  "FDS": {
+   "v": "ok",
+   "why": ""
+  },
+  "MCO": {
+   "v": "ok",
+   "why": ""
+  },
+  "V": {
+   "v": "ok",
+   "why": ""
+  },
+  "AON": {
+   "v": "grille",
+   "why": "assurance, courtage ou bourse : ROIC peu pertinent, grille dédiée"
+  },
+  "ASR": {
+   "v": "nd",
+   "why": "non trouvée sur Baggr (cotation différente)"
+  },
+  "CME": {
+   "v": "grille",
+   "why": "assurance, courtage ou bourse : ROIC peu pertinent, grille dédiée"
+  },
+  "IBP": {
+   "v": "ok",
+   "why": ""
+  },
+  "MORN": {
+   "v": "ok",
+   "why": ""
+  },
+  "0A2LL": {
+   "v": "nd",
+   "why": "non trouvée sur Baggr"
+  },
+  "AYI": {
+   "v": "ok",
+   "why": ""
+  },
+  "AAPL": {
+   "v": "ok",
+   "why": ""
+  },
+  "QCOM": {
+   "v": "ok",
+   "why": ""
+  },
+  "ATAT": {
+   "v": "court",
+   "why": "moins de 10 ans de comptes sur Baggr : jugée sur la période disponible"
+  },
+  "TEL": {
+   "v": "ko",
+   "why": "ROIC 10 ans 14,2 % (< 15 %)",
+   "spread": 5.7
+  },
+  "WHD": {
+   "v": "ok",
+   "why": ""
+  },
+  "DLB": {
+   "v": "ko",
+   "why": "ROIC 10 ans 13,3 % (< 15 %)",
+   "spread": 5.9
+  },
+  "SANM": {
+   "v": "ko",
+   "why": "ROIC 10 ans 12,4 % (< 15 %)",
+   "spread": 4.4
+  },
+  "PTC": {
+   "v": "ko",
+   "why": "ROIC 10 ans 9,2 % (< 15 %)",
+   "spread": 0.6
   }
  }
 }
