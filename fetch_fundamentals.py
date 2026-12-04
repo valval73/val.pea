@@ -35,6 +35,9 @@ try:
 except Exception:
     MOAT_TRAJ = {}
 IRR_MIN_BUY = 12.0   # decision du 06/11/2026, testee et gardee
+IRR_MIN_BUY_CTO = 13.5   # 04/12/2026 : equivalent net du 12 % PEA (PFU 31,4 % en 2026)
+RSM_MIN = 8.0            # 04/12/2026 : rendement minimal sans changement de multiple
+MCAP_MIN = 500.0         # 04/12/2026 : capitalisation minimale en M EUR
 try:
     from moat import UNCERTAINTY, MARGIN
 except Exception:
@@ -537,6 +540,18 @@ def compute_quality(t, sector_cat):
             capex = _row_series(cf, 'Capital Expenditure')
             fcf = [(o + c) if (o is not None and c is not None) else None
                    for o, c in zip(ocf, capex)]
+        # 04/12/2026 (methode v2, question 4) : la remuneration en actions (SBC)
+        # est un vrai cout pour l'actionnaire (dilution) mais n'apparait pas dans
+        # le free cash flow. On la retire du FCF retenu pour la conversion cash.
+        sbc = _row_series(cf, 'Stock Based Compensation')
+        fcf_raw = list(fcf)
+        if sbc:
+            fcf = [(f - (sb or 0)) if f is not None else None
+                   for f, sb in zip(fcf, sbc + [None] * max(0, len(fcf) - len(sbc)))]
+            _pr = [(sb, f) for sb, f in zip(sbc[:4], fcf_raw[:4]) if sb is not None and f is not None]
+            if _pr and sum(f for _, f in _pr) > 0:
+                res['sbcr'] = round(sum(sb for sb, _ in _pr) / sum(f for _, f in _pr) * 100, 0)
+        res['fcfa0'] = fcf[0] if fcf and fcf[0] is not None else None
         # Historique affiche dans la fiche (05/10/2026) : CA, resultat net,
         # cash-flow libre en millions, du plus recent au plus ancien.
         try:
@@ -573,6 +588,18 @@ def compute_quality(t, sector_cat):
                 # EA est infini, pas absent. On le compte 100 % au lieu de l'exclure.
                 roicxs.append(100.0)
         res['roic'] = round(_median(roics), 1) if roics else None
+        # 04/12/2026 (methode v2, question 5) : le ROIC tient-il ? Baisse marquee =
+        # dernier exercice < 75 % de la mediane ET deux baisses d'affilee.
+        _rs = [nopats[i] / ics[i] * 100 for i in sorted(nopats)]
+        if len(_rs) >= 3:
+            _md = _median(_rs)
+            res['roic0'] = round(_rs[0], 1)
+            if _md and _rs[0] < 0.75 * _md and _rs[0] < _rs[1] < _rs[2]:
+                res['roict'] = 'baisse'
+            elif _md and _rs[0] > 1.10 * _md and _rs[0] > _rs[1]:
+                res['roict'] = 'hausse'
+            else:
+                res['roict'] = 'stable'
         res['roicx'] = round(_median(roicxs), 1) if roicxs else None
         # 17/10/2026 (lettre MasterBourse, cas Kri Kri) : rendement du capital
         # AJOUTE (ROIIC) = hausse du NOPAT / hausse des capitaux investis entre
@@ -639,6 +666,11 @@ def compute_quality(t, sector_cat):
             _om = [x for x in _om if x is not None]
             if len(_om) >= 2:
                 res['om0'], res['om3'] = round(_om[0], 1), round(_om[-1], 1)
+            # 04/12/2026 (methode v2, question 9) : marge actuelle / mediane des
+            # exercices publies. > 1,2 = sommet : on valorise sur la marge mediane.
+            _omd = _median(_om) if len(_om) >= 3 else None
+            if _omd and _omd > 0 and _om[0] > 0:
+                res['omr'] = round(_om[0] / _omd, 2)
         except Exception:
             pass
         ops = [x for x in opinc[:4] if x is not None]
@@ -1457,6 +1489,12 @@ def fetch_one(ticker, yf_sym, sector):
         # Yahoo ne donne que 4 ans ; une qualite qui ne tient pas sur 10 ans sort
         # du filtre, sans exception. 'court' (< 10 ans de comptes) : jugee sur
         # la periode disponible, signalee. ROIC - WACC sur 10 ans affiche comme marqueur.
+        # 04/12/2026 (methode v2) : capitalisation en millions d'euros (taux approximatifs,
+        # suffisants pour un seuil de 500 M EUR : liquidite et frais d'achat).
+        _FX = {'EUR': 1, 'USD': 0.92, 'CHF': 1.05, 'GBP': 1.17, 'GBp': 0.0117, 'GBX': 0.0117,
+               'SEK': 0.087, 'NOK': 0.085, 'DKK': 0.134, 'PLN': 0.23, 'CAD': 0.67}
+        if info.get('marketCap') and info.get('currency') in _FX:
+            result['mcap'] = round(info['marketCap'] * _FX[info['currency']] / 1e6, 0)
         _c10 = C10.get(ticker)
         if _c10:
             result['c10'] = _c10['v']
@@ -1499,6 +1537,20 @@ def fetch_one(ticker, yf_sym, sector):
                     fwd_v = min(fwd_v, e_c) if fwd_v else e_c
                 result['grid'] = result.get('grid') or 'cyclique'
             result['gmod'] = round(g_c, 1)
+            # 04/12/2026 (methode v2) : marge au sommet -> benefice ramene a la marge mediane
+            _omr = result.get('omr')
+            if _omr and _omr > 1.2:
+                eps_ttm = eps_ttm / _omr if eps_ttm else eps_ttm
+                fwd_v = fwd_v / _omr if fwd_v else fwd_v
+                result['mnorm'] = True
+            # 04/12/2026 (methode v2, question 10) : rendement SANS changement de
+            # multiple = rendement du FCF (apres remuneration en actions) + croissance.
+            # Ce que rapporte l'action si le marche ne la paie jamais plus cher.
+            _mc, _fa = info.get('marketCap'), result.get('fcfa0')
+            _same = not (info.get('financialCurrency') and info.get('currency')
+                         and info.get('financialCurrency') != info.get('currency'))
+            if _mc and _mc > 0 and _fa is not None and _same:
+                result['rsm'] = round(_fa / _mc * 100 + g_c, 1)
             v = qarp_value(fwd_v, eps_ttm, None, None, roic_v, g1_override=g_c / 100)
             result['gimp'] = implied_growth(fwd_v, eps_ttm, roic_v, result['price'])
             if v:
@@ -1707,7 +1759,10 @@ def compute_all_scores():
                         'qok': bool(re.search(r"(?<![A-Za-z0-9_])qok:true", block)),
                         'knife': bool(re.search(r"(?<![A-Za-z0-9_])knife:true", block)),
                         'mscore': g('mscore', None), 'regu': g('regu', None), 'regn': g('regn', None),
-                        'irr': g('irrn', None) if g('irrn', None) is not None else g('irr', None)})
+                        'irr': g('irrn', None) if g('irrn', None) is not None else g('irr', None),
+                        'cto': bool(re.search(r"sector:'[^']*compte-titres", block)),
+                        'rsm': g('rsm', None), 'mcap': g('mcap', None),
+                        'roict': (re.search(r"roict:'(\w*)'", block) or [None, ''])[1]})
 
     by_cap = {}
     for e in entries:
@@ -1766,8 +1821,20 @@ def derive_signal(grade, e):
         # 07/11/2026 : decision du 06/11 (backtest rendement_min_12, 2021-2026) :
         # achat seulement si le rendement attendu au cours du jour atteint 12 %/an
         # (net de retenue a la source). Meme resultat, un tiers d'achats en moins.
-        low_ret = e.get('irr') is None or e['irr'] < IRR_MIN_BUY
-        return ('watch', True) if (e.get('knife') or weak_moat or irregular or low_ret) else ('buy', True)
+        # 04/12/2026 (methode v2) : compte-titres taxe a 31,4 % contre 18,6 % de
+        # prelevements sociaux en PEA apres 5 ans : il faut ~13,5 % brut pour le
+        # meme rendement net que 12 % en PEA.
+        hurdle = IRR_MIN_BUY_CTO if e.get('cto') else IRR_MIN_BUY
+        low_ret = e.get('irr') is None or e['irr'] < hurdle
+        # rendement sans changement de multiple < 8 % : l'achat repose sur l'humeur du marche
+        low_rsm = e.get('rsm') is not None and e['rsm'] < RSM_MIN
+        # ROIC en baisse marquee : le moat s'erode peut-etre -> contre-expertise d'abord
+        roic_down = e.get('roict') == 'baisse'
+        # capitalisation < 500 M EUR : liquidite et frais
+        small = e.get('mcap') is not None and 0 < e['mcap'] < MCAP_MIN
+        if e.get('knife') or weak_moat or irregular or low_ret or low_rsm or roic_down or small:
+            return ('watch', True)
+        return ('buy', True)
     if p <= dcfm:
         return ('watch', False)
     return ('hold', False)
@@ -1829,6 +1896,10 @@ def set_quality_fields(block, data):
         block = _set_field(block, 'mtrajw', txt(data.get('mtrajw')))
     block = _set_field(block, 'gused', num(data.get('gused')))
     block = _set_field(block, 'c10', txt(data.get('c10')))
+    for _k in ('sbcr', 'roic0', 'omr', 'rsm', 'mcap'):
+        block = _set_field(block, _k, num(data.get(_k)))
+    block = _set_field(block, 'roict', txt(data.get('roict')))
+    block = _set_field(block, 'mnorm', 'true' if data.get('mnorm') else 'false')
     block = _set_field(block, 'c10why', txt(data.get('c10why')))
     block = _set_field(block, 'spread10', num(data.get('spread10')))
     block = _set_field(block, 'place', txt(data.get('place')))

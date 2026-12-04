@@ -104,6 +104,16 @@ def main():
             + ("<b>argent neuf → ETF</b>" if part > MAX_STOCKS else "achat d'action possible si un candidat remplit le mandat (bloc 3)") + "</p>")
         out("<table border=1 cellpadding=4 style='border-collapse:collapse'><tr><th>Ligne</th><th>Poids poche actions</th><th>Depuis le 01/11</th><th>Cours</th><th>PRU</th></tr>"
             + ''.join(rows) + "</table>")
+        # 04/12/2026 (methode v2) : au plus 2 lignes par moteur economique
+        from moteurs import moteur
+        _mot = {}
+        for p in stocks:
+            _mot.setdefault(moteur(p['ticker'], by[p['ticker']].get('sector')), []).append(by[p['ticker']].get('name', p['ticker']))
+        _over = {k: v for k, v in _mot.items() if len(v) > 2}
+        out("<p><b>Moteurs</b> (au plus 2 lignes par moteur) : " + ' · '.join(f"{k} : {len(v)}" for k, v in sorted(_mot.items(), key=lambda x: -len(x[1]))) + "</p>")
+        if _over:
+            out("<p style='color:#b3261e'><b>Trop de lignes sur un même moteur</b> : " + ' ; '.join(f"{k} ({', '.join(v)})" for k, v in _over.items())
+                + " → pas d'achat sur ce moteur, et la plus faible des lignes est la première candidate à la vente.</p>")
         out("<p style='color:#6b7487'>Le bilan qui compte est à 3 ans (novembre 2029). Un mois ne dit rien ; il est affiché pour que l'habitude de mesurer s'installe.</p>")
 
     # ---------- 2. Lignes hors grille ----------
@@ -145,8 +155,9 @@ def main():
         irr = s.get('irr') or 0
         ce = last_ce(CE, s['ticker'])
         st = []
-        if irr < IRR_MIN:
-            st.append(f"rendement attendu {fr(irr,1)} % &lt; 12 % → non")
+        _h = 13.5 if 'compte-titres' in (s.get('sector') or '') else IRR_MIN
+        if irr < _h:
+            st.append(f"rendement attendu {fr(irr,1)} % &lt; {fr(_h,1)} % → non")
         if s.get('dq') or s.get('x2'):
             st.append("donnée à vérifier → non")
         if not ce:
@@ -157,7 +168,7 @@ def main():
         held = any(p['ticker'] == s['ticker'] for p in stocks)
         pal = 2 if s.get('price') <= (s.get('el') or 0) else 1
         fresh = ce and (today - datetime.strptime(ce['date'], '%Y-%m-%d').date()).days <= CE_MAX_DAYS
-        base = irr >= IRR_MIN and not (s.get('dq') or s.get('x2')) and fresh and not held
+        base = irr >= _h and not (s.get('dq') or s.get('x2')) and fresh and not held
         # mandat 5.4 : intacte -> palier normal ; fragilisee -> un palier de moins (rien au palier 1, demi au palier 2)
         ok = base and (ce.get('concl') == 'intacte' or (ce.get('concl') == 'fragilisee' and pal == 2))
         taille = ('position complète 5 %' if ce and ce.get('concl') == 'intacte' and pal == 2 else 'demi-position 2,5 %') if ok else ''
