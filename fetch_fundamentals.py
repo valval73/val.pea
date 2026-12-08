@@ -1678,6 +1678,15 @@ def fetch_one(ticker, yf_sym, sector):
         # d'achat automatique : la these doit etre reverifiee a la main.
         b52h = result.get('b52h') or 0
         result['knife'] = bool(b52h > 0 and result.get('price', 0) < b52h * 0.65)
+        # 08/12/2026 : le couteau bloquait l'achat sans fin, alors qu'un rendement
+        # attendu >= 12 % sur une action de qualite suppose presque toujours une
+        # forte baisse. La regle dit "tant que la cause n'est pas comprise" : une
+        # contre-expertise recente (< 90 j) intacte ou fragilisee leve le blocage.
+        if result['knife']:
+            _ce_k = ce_recente_non_cassee(ticker)
+            if _ce_k:
+                result['knife'] = False
+                result['knife_ce'] = _ce_k
         # Etape 4 : indicateurs de fiche recalcules
         result.update(compute_extras(t, info))
         # Cotations hors euro (ex. Novo Nordisk en DKK) : tout ce qui est un
