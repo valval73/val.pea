@@ -1,6 +1,6 @@
-# Mandat de gestion VAL.PEA — v2 (validé au comité du 06/12/2026)
+# Mandat de gestion VAL.PEA — v2.1 (v2 validée au comité du 06/12/2026, précisée le 08/12/2026)
 
-Une page. Remplace la v1.0. Aucune retouche avant le bilan d'octobre 2027.
+Une page. Remplace la v1.0. v2.1 : mots flous remplacés par des seuils vérifiables, règle du cash remise en sortie. Aucune autre retouche avant le bilan d'octobre 2027.
 Principe : la grille décide **si** on vend ; le cours décide seulement **quand**. Jamais sur le prix seul.
 
 ## 1. Objectif et arbitre
@@ -11,7 +11,7 @@ Principe : la grille décide **si** on vend ; le cours décide seulement **quand
 ## 2. Argent
 - Chaque versement : **70 % ETF** (DCA mensuel), **30 % poche d'achat**.
 - La part ETF va d'abord à l'ETF en retard sur la cible **80 % Monde / 20 % Émergents** (rééquilibrage par les versements, sans vente).
-- La poche d'achat reçoit aussi **100 % du produit des ventes**. Elle achète la meilleure action qui passe la porte d'entrée (point 4) ; sans achat pendant 6 mois, le surplus part à l'ETF.
+- La poche d'achat reçoit aussi **100 % du produit des ventes**. Elle achète l'action qui passe la porte d'entrée (point 4) avec le **rendement attendu prudent le plus élevé** ; sans achat pendant 6 mois, le surplus part à l'ETF.
 - Pas de plafond d'actions : le poids de l'ETF découle de la grille. Jamais de DCA ni de renforcement sur une même action.
 
 ## 3. Portefeuille
@@ -27,21 +27,22 @@ Principe : la grille décide **si** on vend ; le cours décide seulement **quand
 4. Croissance du chiffre d'affaires ≥ 3 %/an sur 10 ans.
 
 **B. Elle le restera**
-5. ROIC stable ou en hausse (pas de baisse marquée deux ans de suite).
-6. Réinvestissement rentable (ROIIC ≥ 15 %) ou cash rendu aux actionnaires ; pas de dilution.
-7. Croissance supérieure à celle de ses 3 principaux concurrents.
+5. ROIC sans **baisse marquée** = dernier exercice < 75 % de la médiane 10 ans **et** deux baisses d'affilée.
+6. Réinvestissement rentable (ROIIC ≥ 15 %) ou cash rendu aux actionnaires ; nombre d'actions **pas en hausse sur 3 ans**.
+7. Croissance **au moins égale à la médiane** de ses 3 principaux concurrents.
 8. Pré-mortem écrit : « en 2036 elle a perdu 70 %, pourquoi ? » ; aucun chiffre n'annonce déjà ces causes.
 
 **C. Le prix paie le risque**
 9. Bénéfice ramené à la marge médiane si la marge est au sommet ; rendement attendu prudent **≥ 12 % (PEA) / ≥ 13,5 % (compte-titres)**.
-10. Rendement sans changement de multiple ≥ 8 %, et croissance supposée par le marché (Reverse DCF) inférieure aux prévisions.
+10. Rendement sans changement de multiple ≥ 8 %, et croissance supposée par le marché (Reverse DCF) inférieure à la **croissance retenue par le screener** (la plus basse des trois mesures), jamais aux prévisions des analystes.
 
 Décision écrite au journal le jour même : « le marché suppose X, je mesure Y ».
 
 ## 5. Porte de sortie : rester
 Une ligne détenue reste tant que :
 - **ROIC total médian des 3 derniers exercices ≥ 12 %** ;
-- ROIC sans baisse marquée deux ans de suite ;
+- ROIC sans baisse marquée (définition du point 5) ;
+- cash : free cash flow ≥ 60 % du bénéfice (60-80 % : on garde sans racheter ; **sous 60 % deux exercices de suite : vente**) ; banques, assurances, foncières exclues de ce test ;
 - dernière contre-expertise non « cassée ».
 Les cycliques se jugent face à leurs concurrents directs, avec le garde-fou dette.
 Une ligne qui passe ces conditions n'a **ni objectif de prix, ni stop** : elle court (seule la règle de poids s'applique).
