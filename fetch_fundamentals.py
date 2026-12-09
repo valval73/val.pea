@@ -1866,12 +1866,13 @@ def derive_signal(grade, e):
         roic_down = e.get('roict') == 'baisse'
         # capitalisation < 500 M EUR : liquidite et frais
         small = e.get('mcap') is not None and 0 < e['mcap'] < MCAP_MIN
-        if e.get('knife') or weak_moat or irregular or low_ret or low_rsm or roic_down or small:
-            return ('watch', True)
-        # 09/12/2026 : question 7 du mandat v2 (cas Deckers, faux 'achat possible')
+        # 09/12/2026 : question 7 du mandat v2 (cas Deckers, faux 'achat possible').
+        # Calculee pour toute action de qualite en zone, pour qu'on la voie meme
+        # quand une autre regle bloque deja l'achat.
         q7, own, med = croissance_vs_concurrents(e['ticker'])
         e['q7'] = q7 if q7 != 'retard' else 'retard %+.1f %% contre %+.1f %%' % (own, med)
-        if q7 != 'ok':
+        if (e.get('knife') or weak_moat or irregular or low_ret or low_rsm or roic_down or small
+                or q7 != 'ok'):
             return ('watch', True)
         return ('buy', True)
     if p <= dcfm:
