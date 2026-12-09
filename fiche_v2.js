@@ -58,6 +58,8 @@ function verdict(s){
     var why = s.knife ? 'mais chute en cours (cours très sous son plus haut d’un an) : comprendre la cause avant d’acheter.'
       : (s.mscore==null||s.mscore<3) ? 'mais moat jugé insuffisant (< 3/5).'
       : (s.regu!=null && s.regn && s.regu < s.regn-1) ? 'mais croissance irrégulière ('+s.regu+'/'+s.regn+' années de hausse du CA).'
+      : (s.q7==='absent') ? 'mais sa croissance n’est pas encore comparée à celle de ses concurrents (question 7 du mandat) : pas d’achat avant.'
+      : (s.q7 && s.q7.indexOf('retard')===0) ? 'mais elle grandit moins vite que ses concurrents ('+s.q7.replace('retard ','')+', question 7 du mandat).'
       : '';
     return {t:'EN ZONE · PRUDENCE', c:C.or, x:'Cours dans la zone d’achat '+why+base};
   }

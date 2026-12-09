@@ -1802,7 +1802,32 @@ def compute_all_scores():
         if e.get('knife') and g in ('A', 'B'):
             g = 'C'
         grades[e['ticker']] = (g, derive_signal(g, e))
+        if e.get('q7'):
+            patch_scores.q7 = getattr(patch_scores, 'q7', {}); patch_scores.q7[e['ticker']] = e['q7']
     return grades
+
+_PEERS_CACHE = None
+def croissance_vs_concurrents(ticker):
+    """Mandat v2, question 7 (09/12/2026) : croissance du chiffre d'affaires au
+    moins egale a la mediane de ses 3 principaux concurrents (peers.js, mis a
+    jour chaque dimanche par fetch_peers.py, croissance sur un an Yahoo).
+    Renvoie (statut, croissance de l'action, mediane) ; statut 'ok', 'retard'
+    ou 'absent' (concurrents pas encore definis ou chiffre manquant).
+    Sans comparaison, pas d'achat possible : on ne peut pas repondre a la question."""
+    global _PEERS_CACHE
+    if _PEERS_CACHE is None:
+        try:
+            t = open('peers.js', encoding='utf-8').read()
+            _PEERS_CACHE = json.loads(re.search(r'const PEERS = (\{.*\});', t, re.S).group(1)).get('groups', {})
+        except Exception as ex:
+            print('peers.js illisible', ex)
+            _PEERS_CACHE = {}
+    g = _PEERS_CACHE.get(ticker) or {}
+    own = (g.get('self') or {}).get('revg')
+    med = (g.get('med') or {}).get('revg')
+    if own is None or med is None:
+        return ('absent', own, med)
+    return ('ok' if own >= med else 'retard', own, med)
 
 def derive_signal(grade, e):
     """Conseil derive des chiffres -- regle QARP du 04/10/2026 :
@@ -1843,6 +1868,11 @@ def derive_signal(grade, e):
         small = e.get('mcap') is not None and 0 < e['mcap'] < MCAP_MIN
         if e.get('knife') or weak_moat or irregular or low_ret or low_rsm or roic_down or small:
             return ('watch', True)
+        # 09/12/2026 : question 7 du mandat v2 (cas Deckers, faux 'achat possible')
+        q7, own, med = croissance_vs_concurrents(e['ticker'])
+        e['q7'] = q7 if q7 != 'retard' else 'retard %+.1f %% contre %+.1f %%' % (own, med)
+        if q7 != 'ok':
+            return ('watch', True)
         return ('buy', True)
     if p <= dcfm:
         return ('watch', False)
@@ -1852,6 +1882,7 @@ def patch_scores(grades):
     with open('data.js', 'r', encoding='utf-8') as f:
         content = f.read()
     updated = 0
+    q7s = getattr(patch_scores, 'q7', {})
     for ticker, (grade, (rec, zone)) in grades.items():
         tp = content.find(f"ticker:'{ticker}'")
         if tp == -1: continue
@@ -1861,6 +1892,7 @@ def patch_scores(grades):
         nb = re.sub(r"score:'[ABCD]'", f"score:'{grade}'", block, count=1)
         nb = re.sub(r"rec:'\w+'", f"rec:'{rec}'", nb, count=1)
         nb = re.sub(r"zone:(true|false)", f"zone:{'true' if zone else 'false'}", nb, count=1)
+        nb = _set_field(nb, 'q7', "'" + str(q7s.get(ticker, '')).replace("'", ' ') + "'")
         if nb != block:
             block = nb; updated += 1
         content = content[:tp] + block + content[block_end:]

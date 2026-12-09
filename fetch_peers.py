@@ -3,8 +3,10 @@
 Pour chaque action qui a une fiche, on va chercher chaque semaine chez Yahoo
 les mêmes ratios pour l'action et pour 3 concurrents cotés, puis on calcule
 la médiane des concurrents. Sert à COMPRENDRE (où se situe l'action, le
-secteur est-il à la mode ?), jamais à décider : aucune règle d'achat ou de
-vente n'utilise ces chiffres.
+secteur est-il à la mode ?). Depuis le 09/12/2026, la croissance du chiffre
+d'affaires (revg) sert aussi à la question 7 du mandat v2 : pas d'« achat
+possible » si l'action grandit moins vite que la médiane de ses concurrents,
+ni si ses concurrents ne sont pas encore définis ici.
 
 Sortie : peers.js (const PEERS = {...}), chargé par index.html.
 """
@@ -46,6 +48,8 @@ PEER_MAP = {
     'RHM': [['LDO.MI', 'Leonardo'], ['BA.L', 'BAE Systems'], ['SAAB-B.ST', 'Saab']],
     'ATCO': [['IR', 'Ingersoll Rand'], ['SAND.ST', 'Sandvik'], ['6273.T', 'SMC']],
     'DG': [['FGR.PA', 'Eiffage'], ['ACS.MC', 'ACS'], ['EN.PA', 'Bouygues']],
+    # 09/12/2026 : vrais concurrents (HOKA face a On et Asics, UGG face a Birkenstock)
+    'DECK': [['ONON', 'On'], ['7936.T', 'Asics'], ['BIRK', 'Birkenstock']],
 }
 
 FIELDS = ('pe', 'fpe', 'eveb', 'om', 'roe', 'revg', 'pfcf')
