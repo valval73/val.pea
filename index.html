@@ -752,6 +752,9 @@ function pdfFiche(){
 // PORTEFEUILLE — stockage localStorage
 // ═══════════════════════════════════════════════════════
 var PTF = []; try{PTF=JSON.parse(localStorage.getItem('pea_ptf')||'[]');}catch(e){}
+// 10/12/2026 : identifiants toujours en texte (une ligne avec un id numerique rendait vente/crayon/croix inactifs)
+function ptfNormIds(){try{PTF.forEach(function(p){if(p&&p.id!=null)p.id=String(p.id);});}catch(e){}}
+ptfNormIds();
 var PTF_HIST = []; try{PTF_HIST=JSON.parse(localStorage.getItem('pea_ptf_hist')||'[]');}catch(e){}
 let ptfEditId = null;
 
@@ -1003,7 +1006,7 @@ function ptfAdd(){
 
   if(ptfEditId){
     // MODE ÉDITION: remplacer la position existante
-    var idx=PTF.findIndex(function(p){return p.id===ptfEditId;});
+    var idx=PTF.findIndex(function(p){return String(p.id)===String(ptfEditId);});
     // 26/10/2026 : le crayon REMPLACE la position (quantite totale + PRU), il n'ajoute pas.
     // Garde-fou : si la quantite change, on previent et on oriente vers "Ajouter" pour un achat.
     if(idx>=0 && qty!==PTF[idx].qty){
@@ -1044,30 +1047,10 @@ function ptfAdd(){
   var inf=document.getElementById('ptf-sel-info');if(inf)inf.style.display='none';
 }
 
-function ptfSell(id){
-  var pos=PTF.find(function(p){return p.id===id;});
-  if(!pos)return;
-  var s=S.find(function(x){return x.ticker===pos.ticker;});
-  var ca=s?s.price:pos.pru;
-  var pvL=(ca-pos.pru)*pos.qty;
-  var pvPct=((ca-pos.pru)/pos.pru*100);
-  var pvLbl=(pvL>=0?'+':'')+Math.round(pvL)+'E ('+(pvPct>=0?'+':'')+pvPct.toFixed(1)+'%)';
-  var msg=pos.ticker+' - '+pos.qty+' titres\nPRU: '+pos.pru.toFixed(2)+'E\nCours: '+ca.toFixed(2)+'E\nPV/MV latente: '+pvLbl+'\n\nPrix de vente reel (E):';
-  var pxStr=prompt(msg,ca.toFixed(2));
-  if(pxStr===null)return;
-  var px=parseFloat(pxStr)||ca;
-  var pnl=(px-pos.pru)*pos.qty;
-  var pct=((px-pos.pru)/pos.pru*100);
-  var pf=(pnl>=0?'+':'')+Math.round(pnl)+'E ('+(pct>=0?'+':'')+pct.toFixed(1)+'%)';
-  if(!confirm('Vente '+pos.qty+' '+pos.ticker+' a '+px.toFixed(2)+'E - PV/MV: '+pf))return;
-  PTF_HIST.push({id:Date.now().toString(),type:'vente',ticker:pos.ticker,qty:pos.qty,pru:pos.pru,prixVente:px,pnl:pnl,pct:pct,date:new Date().toLocaleDateString('fr-FR'),note:'Vente a '+px.toFixed(2)+'E - PV/MV: '+pf});
-  PTF=PTF.filter(function(p){return p.id!==id;});
-  ptfSave();
-  ptfRender();
-}
+// 10/12/2026 : ancienne ptfSell supprimee (remplacee par la fenetre de vente integree plus bas)
 
 function ptfDelete(id){
-  const pos = PTF.find(p=>p.id===id);
+  const pos = PTF.find(p=>String(p.id)===String(id));
   if(!pos) return;
   const s = S.find(x=>x.ticker===pos.ticker);
   const coursActuel = s ? s.price : pos.pru;
@@ -1093,13 +1076,13 @@ function ptfDelete(id){
     date:new Date().toLocaleDateString('fr-FR'),
     note:'PV/MV: '+pvLabel
   });
-  PTF = PTF.filter(p=>p.id!==id);
+  PTF = PTF.filter(p=>String(p.id)!==String(id));
   ptfSave();
   ptfRender();
 }
 
 function ptfEdit(id){
-  const pos = PTF.find(p=>p.id===id);
+  const pos = PTF.find(p=>String(p.id)===String(id));
   if(!pos) return;
   ptfEditId = id;
   // Remplir le champ visible ET le hidden
@@ -2910,6 +2893,7 @@ function ptfLoadProfile(name){
     if(raw) JSON.parse(raw).forEach(function(x){PTF.push(x);});
     if(hist) JSON.parse(hist).forEach(function(x){PTF_HIST.push(x);});
   } catch(e){}
+  ptfNormIds();
 }
 
 function ptfSwitchProfile(name,btn){
@@ -4181,7 +4165,7 @@ function laboVirtAdd(){
 }
 
 function laboVirtDelete(id){
-  laboVirtSave(laboVirtLoad().filter(function(p){return p.id!==id;}));
+  laboVirtSave(laboVirtLoad().filter(function(p){return String(p.id)!==String(id);}));
   laboVirtRefresh();
 }
 
@@ -4415,31 +4399,52 @@ function filtScoreMid(btn){
 // ===== MODAL VENTE =====
 var _sellId=null;
 function ptfSell(id){
-  // 25/10/2026 : vente partielle ou totale (l'ancienne fenetre de vente n'existait pas : le bouton ne faisait rien)
-  var pos=PTF.find(function(p){return p.id===id;});if(!pos)return;
+  // 10/12/2026 : formulaire integre a la page. Les fenetres natives (prompt/confirm)
+  // sont bloquees sur telephone (app ouverte depuis une autre app ou l'ecran d'accueil) : le bouton ne faisait rien.
+  var pos=PTF.find(function(p){return String(p.id)===String(id);});if(!pos)return;
   var s=S.find(function(x){return x.ticker===pos.ticker;});var ca=s?s.price:pos.pru;
-  var q=prompt(pos.ticker+' : '+pos.qty+' titres détenus (PRU '+pos.pru.toFixed(2)+' €).\nCombien en as-tu vendu ? (décimales acceptées, ex. 0,35)', pos.qty);
-  if(q===null)return; q=parseFloat(String(q).replace(',','.'));
-  if(!(q>0)||q>pos.qty+1e-9){alert('Quantité invalide (entre 0 et '+pos.qty+').');return;}
-  var px=prompt('Prix de vente réel par action (€) :', ca.toFixed(2)); if(px===null)return;
-  px=parseFloat(String(px).replace(',','.')); if(!(px>0)){alert('Prix invalide');return;}
-  var d=prompt('Date de la vente (jj/mm/aaaa) :', new Date().toLocaleDateString('fr-FR')); if(d===null)return;
-  var pnl=(px-pos.pru)*q, pct=pos.pru>0?((px-pos.pru)/pos.pru*100):0;
-  var pf=(pnl>=0?'+':'')+Math.round(pnl)+' € ('+(pct>=0?'+':'')+pct.toFixed(1)+' %)';
-  var rest=Math.round((pos.qty-q)*1e6)/1e6;
-  if(!confirm('Vente de '+q+' '+pos.ticker+' à '+px.toFixed(2)+' € le '+d+'\nPlus ou moins-value : '+pf+'\nIl restera '+rest+' titre(s), au même PRU.'))return;
-  PTF_HIST.push({id:Date.now().toString(),type:'vente',ticker:pos.ticker,qty:q,pru:pos.pru,prixVente:px,pnl:pnl,pct:pct,date:d,note:'Vente de '+q+' à '+px.toFixed(2)+' €'});
-  if(rest<=0){ PTF=PTF.filter(function(p){return p.id!==id;}); } else { pos.qty=rest; }
-  ptfSave(); ptfRender();
+  _sellId=id;
+  var m=document.getElementById('sell-modal');
+  if(!m){m=document.createElement('div');m.id='sell-modal';document.body.appendChild(m);}
+  m.style.cssText='position:fixed;inset:0;background:rgba(10,20,35,.55);z-index:99999;display:flex;align-items:center;justify-content:center;padding:16px';
+  var today=new Date().toISOString().slice(0,10);
+  m.innerHTML='<div style="background:#fff;color:#1f2a37;border-radius:12px;max-width:420px;width:100%;padding:18px;font:15px/1.4 system-ui,sans-serif;box-shadow:0 10px 40px rgba(0,0,0,.3)">'
+   +'<div style="font-weight:700;font-size:17px;margin-bottom:4px">💰 Vente '+pos.ticker+'</div>'
+   +'<div style="color:#5b6573;font-size:13px;margin-bottom:12px">'+pos.qty+' titres détenus · PRU '+pos.pru.toFixed(2)+' € · cours '+ca.toFixed(2)+' €</div>'
+   +'<label style="display:block;font-size:13px;margin-top:6px">Quantité vendue</label>'
+   +'<input id="sell-qty-input" type="text" inputmode="decimal" value="'+pos.qty+'" style="width:100%;padding:10px;font-size:16px;border:1px solid #c9d0d9;border-radius:8px;box-sizing:border-box">'
+   +'<label style="display:block;font-size:13px;margin-top:10px">Prix de vente réel par action (€)</label>'
+   +'<input id="sell-price-input" type="text" inputmode="decimal" value="'+ca.toFixed(2)+'" style="width:100%;padding:10px;font-size:16px;border:1px solid #c9d0d9;border-radius:8px;box-sizing:border-box">'
+   +'<label style="display:block;font-size:13px;margin-top:10px">Date de la vente</label>'
+   +'<input id="sell-date-input" type="date" value="'+today+'" style="width:100%;padding:10px;font-size:16px;border:1px solid #c9d0d9;border-radius:8px;box-sizing:border-box">'
+   +'<div id="sell-recap" style="margin-top:12px;padding:10px;background:#f1f3f6;border-radius:8px;font-size:14px"></div>'
+   +'<div id="sell-err" style="color:#b42318;font-size:13px;margin-top:6px;min-height:16px"></div>'
+   +'<div style="display:flex;gap:10px;margin-top:8px">'
+   +'<button type="button" onclick="closeSellModal()" style="flex:1;padding:12px;border-radius:8px;border:1px solid #c9d0d9;background:#fff;font-size:15px">Annuler</button>'
+   +'<button type="button" onclick="confirmSell()" style="flex:1;padding:12px;border-radius:8px;border:0;background:#1e5aa8;color:#fff;font-weight:700;font-size:15px">Enregistrer la vente</button>'
+   +'</div></div>';
+  ['sell-qty-input','sell-price-input'].forEach(function(i){document.getElementById(i).addEventListener('input',sellModalUpdate);});
+  sellModalUpdate();
 }
-function sellModalUpdate(){}
+function _sellNum(id){return parseFloat(String(document.getElementById(id).value).replace(/\s/g,'').replace(',','.'));}
+function sellModalUpdate(){
+  var pos=PTF.find(function(p){return String(p.id)===String(_sellId);});if(!pos)return;
+  var q=_sellNum('sell-qty-input'),px=_sellNum('sell-price-input'),r=document.getElementById('sell-recap');
+  if(!(q>0)||!(px>0)){r.textContent='Saisis la quantité et le prix.';return;}
+  var pnl=(px-pos.pru)*q,pct=pos.pru>0?(px-pos.pru)/pos.pru*100:0,rest=Math.round((pos.qty-q)*1e6)/1e6;
+  r.innerHTML='Montant : <b>'+(q*px).toFixed(2)+' €</b><br>Plus ou moins-value : <b style="color:'+(pnl>=0?'#1a7f37':'#b42318')+'">'+(pnl>=0?'+':'')+pnl.toFixed(2)+' € ('+(pct>=0?'+':'')+pct.toFixed(1)+' %)</b><br>Il restera : '+(rest>0?rest+' titre(s), même PRU':'0 (ligne soldée)');
+}
 function closeSellModal(){var m=document.getElementById('sell-modal');if(m)m.style.display='none';_sellId=null;}
 function confirmSell(){
-  var pos=PTF.find(function(p){return p.id===_sellId;});if(!pos)return;
-  var px=parseFloat(document.getElementById('sell-price-input').value)||0;if(px<=0){alert('Prix invalide');return;}
-  var pnl=(px-pos.pru)*pos.qty,pct=pos.pru>0?((px-pos.pru)/pos.pru*100):0;
-  PTF_HIST.push({id:Date.now().toString(),type:'vente',ticker:pos.ticker,qty:pos.qty,pru:pos.pru,prixVente:px,pnl:pnl,pct:pct,date:new Date().toLocaleDateString('fr-FR'),note:'Vente \u00e0 '+px.toFixed(2)+'\u20ac'});
-  PTF=PTF.filter(function(p){return p.id!==_sellId;});ptfSave();closeSellModal();ptfRender();
+  var pos=PTF.find(function(p){return String(p.id)===String(_sellId);});if(!pos)return;
+  var q=_sellNum('sell-qty-input'),px=_sellNum('sell-price-input'),dv=document.getElementById('sell-date-input').value,e=document.getElementById('sell-err');
+  if(!(q>0)||q>pos.qty+1e-9){e.textContent='Quantité invalide (entre 0 et '+pos.qty+').';return;}
+  if(!(px>0)){e.textContent='Prix invalide.';return;}
+  var d=dv?dv.split('-').reverse().join('/'):new Date().toLocaleDateString('fr-FR');
+  var pnl=(px-pos.pru)*q,pct=pos.pru>0?(px-pos.pru)/pos.pru*100:0,rest=Math.round((pos.qty-q)*1e6)/1e6;
+  PTF_HIST.push({id:Date.now().toString(),type:'vente',ticker:pos.ticker,qty:q,pru:pos.pru,prixVente:px,pnl:pnl,pct:pct,date:d,note:'Vente de '+q+' à '+px.toFixed(2)+' €'});
+  if(rest<=0){PTF=PTF.filter(function(p){return String(p.id)!==String(_sellId);});}else{pos.qty=rest;}
+  ptfSave();closeSellModal();ptfRender();
 }
 
 
