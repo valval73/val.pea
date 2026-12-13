@@ -1,6 +1,6 @@
-# Mandat de gestion VAL.PEA — v2.1 (v2 validée au comité du 06/12/2026, précisée le 08/12/2026)
+# Mandat de gestion VAL.PEA — v2.2 (v2 validée au comité du 06/12/2026, précisée le 08/12/2026 ; v2.2 à valider au comité du 03/01/2027)
 
-Une page. Remplace la v1.0. v2.1 : mots flous remplacés par des seuils vérifiables, règle du cash remise en sortie. Aucune autre retouche avant le bilan d'octobre 2027.
+Une page. Remplace la v1.0 (MANDAT.md, archivée : elle ne s'applique plus). v2.1 : mots flous remplacés par des seuils vérifiables, règle du cash remise en sortie. v2.2 : aucune règle ajoutée ; les leçons de décembre sont rangées dans la question 8, la règle « deux fragilisées » est écrite au point 5. Aucune autre retouche avant le bilan d'octobre 2027.
 Principe : la grille décide **si** on vend ; le cours décide seulement **quand**. Jamais sur le prix seul.
 
 ## 1. Objectif et arbitre
@@ -30,7 +30,7 @@ Principe : la grille décide **si** on vend ; le cours décide seulement **quand
 5. ROIC sans **baisse marquée** = dernier exercice < 75 % de la médiane 10 ans **et** deux baisses d'affilée.
 6. Réinvestissement rentable (ROIIC ≥ 15 %) ou cash rendu aux actionnaires ; nombre d'actions **pas en hausse sur 3 ans**.
 7. Croissance **au moins égale à la médiane** de ses 3 principaux concurrents.
-8. Pré-mortem écrit : « en 2036 elle a perdu 70 %, pourquoi ? » ; aucun chiffre n'annonce déjà ces causes.
+8. Contre-expertise écrite en 4 temps : **pessimiste** (« en 2036 elle a perdu 70 %, pourquoi ? »), **test des 20 ans** (sera-t-elle toujours là et aussi attractive ?), **test du lambda** (le client continue-t-il d'acheter ?), puis **chaque objection réfutée par un chiffre publié**. Le cœur de métier ne ralentit pas. Une objection sans chiffre qui la réfute = non.
 
 **C. Le prix paie le risque**
 9. Bénéfice ramené à la marge médiane si la marge est au sommet ; rendement attendu prudent **≥ 12 % (PEA) / ≥ 13,5 % (compte-titres)**.
@@ -43,7 +43,8 @@ Une ligne détenue reste tant que :
 - **ROIC total médian des 3 derniers exercices ≥ 12 %** ;
 - ROIC sans baisse marquée (définition du point 5) ;
 - cash : free cash flow ≥ 60 % du bénéfice (60-80 % : on garde sans racheter ; **sous 60 % deux exercices de suite : vente**) ; banques, assurances, foncières exclues de ce test ;
-- dernière contre-expertise non « cassée ».
+- dernière contre-expertise non « cassée », et pas **deux « fragilisée » de suite après deux publications différentes** (sinon : vente).
+- Deux trimestres défavorables d'affilée, ou un critère de rupture de la fiche → contre-expertise (jamais une décision à elle seule).
 Les cycliques se jugent face à leurs concurrents directs, avec le garde-fou dette.
 Une ligne qui passe ces conditions n'a **ni objectif de prix, ni stop** : elle court (seule la règle de poids s'applique).
 
