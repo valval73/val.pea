@@ -3,7 +3,7 @@
 comite_mensuel.py — VAL.PEA (14/11/2026)
 
 Rapport du comité d'investissement mensuel (1er dimanche du mois), lu avant
-de décider. Quatre blocs fixes, dans l'ordre du mandat (MANDAT.md, point 7) :
+de décider. Quatre blocs fixes, dans l'ordre du mandat (MANDAT.md, mandat unique, point 7) :
   1. Performance de la poche actions depuis l'instant T (1er nov. 2026) contre l'ETF Monde
   2. Lignes détenues hors grille (qualité, cash, données à vérifier, contre-expertise périmée)
   3. Candidats en zone d'achat et état de leur contre-expertise
