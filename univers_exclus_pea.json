@@ -1926,5 +1926,11 @@
 "MVV1.VI": "doublon (autre cotation, ou deja dans le screener)",
 "OL6.DE": "siege hors UE/EEE (United States) : non eligible PEA",
 "SKFVER-B.ST": "doublon (autre cotation, ou deja dans le screener)",
-"YL8.DE": "siege hors UE/EEE (United States) : non eligible PEA"
+"YL8.DE": "siege hors UE/EEE (United States) : non eligible PEA",
+"1ZG.DE": "siege hors UE/EEE (United Kingdom) : non eligible PEA",
+"5Y0.VI": "siege hors UE/EEE (China) : non eligible PEA",
+"CIEN.VI": "siege hors UE/EEE (United States) : non eligible PEA",
+"DHIN.VI": "siege hors UE/EEE (United States) : non eligible PEA",
+"JBLI.VI": "siege hors UE/EEE (United States) : non eligible PEA",
+"MIDE.VI": "siege hors UE/EEE (China) : non eligible PEA"
 }
