@@ -39,6 +39,16 @@ def courtage(sym):
 # (marges 20 % / 30 %), la plus prudente de la grille.
 MARGES_CANDIDAT = (0.30, 0.20)
 
+# Mandat, question 9 : rendement attendu prudent >= 12 % (PEA) / >= 13,5 % (compte-titres)
+SEUIL_RENDEMENT = {'pea': 12.0, 'cto': 13.5}
+
+
+def en_zone(r, cto):
+    """Zone d'achat : sous le palier 1 ET rendement attendu au seuil du compte."""
+    ra = r.get('rendement_attendu')
+    return bool(r.get('sous_palier1') and ra is not None
+                and ra >= SEUIL_RENDEMENT['cto' if cto else 'pea'])
+
 
 # 18/10/2026 : le PEA exige un siege dans l'UE/EEE. Les places de Vienne,
 # Francfort ou Varsovie cotent aussi des societes americaines ou asiatiques
@@ -213,12 +223,16 @@ def main():
                     if v:
                         r_['palier1'] = round(v * (1 - MARGES_CANDIDAT[1]), 2)
                         r_['palier2'] = round(v * (1 - MARGES_CANDIDAT[0]), 2)
-                        r_['en_zone'] = bool(px <= r_['palier1'])
+                        r_['sous_palier1'] = bool(px <= r_['palier1'])
                     r_.update({'cours': px, 'valeur': round(v, 2) if v else None,
                                'ecart_pct': round((px / v - 1) * 100, 0) if v else None,
                                'rendement_attendu': expected_return(info.get('forwardEps'), info.get('trailingEps'), g, roic_c, px),
                                'croissance_supposee': implied_growth(info.get('forwardEps'), info.get('trailingEps'), roic_c, px),
                                'croissance_retenue': round(g, 1)})
+                    # 16/12/2026 : en zone = sous le palier 1 ET rendement attendu >= seuil
+                    # du mandat (question 9 : 12 % PEA / 13,5 % compte-titres). Avant, le
+                    # seul palier 1 suffisait : faux "achat possible" (Crocs, Dell, Expedia...).
+                    r_['en_zone'] = en_zone(r_, cto)
                 elif r_['qok'] and not same:
                     r_['note'] = 'comptes dans une autre devise que le cours : valorisation non calculee'
                 break

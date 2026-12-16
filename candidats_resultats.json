@@ -8031,13 +8031,14 @@
      "croissance": 17.1,
      "palier1": 468.67,
      "palier2": 410.09,
-     "en_zone": false,
      "cours": 789.0,
      "valeur": 585.84,
      "ecart_pct": 35.0,
      "rendement_attendu": 7.1,
      "croissance_supposee": 16.7,
-     "croissance_retenue": 8.7
+     "croissance_retenue": 8.7,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "YF:COM.MI",
@@ -9305,13 +9306,14 @@
      "croissance": 11.0,
      "palier1": 232.26,
      "palier2": 203.23,
-     "en_zone": false,
      "cours": 372.0,
      "valeur": 290.33,
      "ecart_pct": 28.0,
      "rendement_attendu": 7.2,
      "croissance_supposee": 9.8,
-     "croissance_retenue": 3.9
+     "croissance_retenue": 3.9,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "YF:DSV.VI",
@@ -12494,13 +12496,14 @@
      "croissance": 6.7,
      "palier1": 92.15,
      "palier2": 80.63,
-     "en_zone": false,
      "cours": 125.0,
      "valeur": 115.19,
      "ecart_pct": 9.0,
      "rendement_attendu": 8.1,
      "croissance_supposee": 9.1,
-     "croissance_retenue": 6.7
+     "croissance_retenue": 6.7,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "YF:HAL.AS",

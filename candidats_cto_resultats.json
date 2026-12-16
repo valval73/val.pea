@@ -213,13 +213,14 @@
      "croissance": 7.7,
      "palier1": 163.67,
      "palier2": 143.21,
-     "en_zone": false,
      "cours": 341.43,
      "valeur": 204.58,
      "ecart_pct": 67.0,
      "rendement_attendu": 6.2,
      "croissance_supposee": 20.6,
-     "croissance_retenue": 7.7
+     "croissance_retenue": 7.7,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "XNGS:ABNB",
@@ -238,13 +239,14 @@
      "croissance": 13.4,
      "palier1": 117.33,
      "palier2": 102.67,
-     "en_zone": false,
      "cours": 184.07,
      "valeur": 146.67,
      "ecart_pct": 26.0,
      "rendement_attendu": 7.4,
      "croissance_supposee": 17.8,
-     "croissance_retenue": 11.7
+     "croissance_retenue": 11.7,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "XNGS:ADBE",
@@ -263,13 +265,14 @@
      "croissance": 10.5,
      "palier1": 356.82,
      "palier2": 312.22,
-     "en_zone": true,
      "cours": 204.015,
      "valeur": 446.02,
      "ecart_pct": -54.0,
      "rendement_attendu": 14.8,
      "croissance_supposee": -5.0,
-     "croissance_retenue": 10.5
+     "croissance_retenue": 10.5,
+     "sous_palier1": true,
+     "en_zone": true
     },
     {
      "code": "XNGS:ADP",
@@ -288,13 +291,14 @@
      "croissance": 6.8,
      "palier1": 200.89,
      "palier2": 175.78,
-     "en_zone": false,
      "cours": 316.38,
      "valeur": 251.11,
      "ecart_pct": 26.0,
      "rendement_attendu": 7.3,
      "croissance_supposee": 11.9,
-     "croissance_retenue": 6.8
+     "croissance_retenue": 6.8,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "XNGS:ADSK",
@@ -313,13 +317,14 @@
      "croissance": 12.8,
      "palier1": 201.9,
      "palier2": 176.66,
-     "en_zone": false,
      "cours": 230.95,
      "valeur": 252.38,
      "ecart_pct": -8.0,
      "rendement_attendu": 9.0,
      "croissance_supposee": 9.9,
-     "croissance_retenue": 11.9
+     "croissance_retenue": 11.9,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "XNGS:ALGN",
@@ -416,13 +421,14 @@
      "croissance": 14.1,
      "palier1": 110.5,
      "palier2": 96.68,
-     "en_zone": false,
      "cours": 297.33,
      "valeur": 138.12,
      "ecart_pct": 115.0,
      "rendement_attendu": 5.4,
      "croissance_supposee": 28.8,
-     "croissance_retenue": 11.7
+     "croissance_retenue": 11.7,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "XNGS:CHKP",
@@ -473,13 +479,14 @@
      "croissance": 5.2,
      "palier1": 126.96,
      "palier2": 111.09,
-     "en_zone": false,
      "cours": 206.99,
      "valeur": 158.7,
      "ecart_pct": 30.0,
      "rendement_attendu": 7.1,
      "croissance_supposee": 11.3,
-     "croissance_retenue": 5.2
+     "croissance_retenue": 5.2,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "XNGS:CORT",
@@ -514,13 +521,14 @@
      "croissance": 7.8,
      "palier1": 370.36,
      "palier2": 324.06,
-     "en_zone": false,
      "cours": 1066.32,
      "valeur": 462.95,
      "ecart_pct": 130.0,
      "rendement_attendu": 5.2,
      "croissance_supposee": 30.0,
-     "croissance_retenue": 7.8
+     "croissance_retenue": 7.8,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "XNGS:CPRT",
@@ -555,13 +563,14 @@
      "croissance": 3.6,
      "palier1": 59.2,
      "palier2": 51.8,
-     "en_zone": false,
      "cours": 116.08,
      "valeur": 74.0,
      "ecart_pct": 57.0,
      "rendement_attendu": 6.3,
      "croissance_supposee": 12.2,
-     "croissance_retenue": 2.6
+     "croissance_retenue": 2.6,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "XNGS:CTAS",
@@ -580,13 +589,14 @@
      "croissance": 7.7,
      "palier1": 93.8,
      "palier2": 82.08,
-     "en_zone": false,
      "cours": 220.3,
      "valeur": 117.25,
      "ecart_pct": 88.0,
      "rendement_attendu": 5.8,
      "croissance_supposee": 24.1,
-     "croissance_retenue": 7.7
+     "croissance_retenue": 7.7,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "XNGS:CTSH",
@@ -621,13 +631,14 @@
      "croissance": 4.3,
      "palier1": 66.7,
      "palier2": 58.36,
-     "en_zone": false,
      "cours": 101.42,
      "valeur": 83.37,
      "ecart_pct": 22.0,
      "rendement_attendu": 7.5,
      "croissance_supposee": 8.7,
-     "croissance_retenue": 4.3
+     "croissance_retenue": 4.3,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "XNGS:ERIE",
@@ -662,13 +673,14 @@
      "croissance": 14.1,
      "palier1": 59.39,
      "palier2": 51.96,
-     "en_zone": false,
      "cours": 68.49,
      "valeur": 74.23,
      "ecart_pct": -8.0,
      "rendement_attendu": 8.9,
      "croissance_supposee": 9.6,
-     "croissance_retenue": 12.0
+     "croissance_retenue": 12.0,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "XNGS:EXPE",
@@ -687,13 +699,14 @@
      "croissance": 8.1,
      "palier1": 323.92,
      "palier2": 283.43,
-     "en_zone": true,
      "cours": 248.29,
      "valeur": 404.89,
      "ecart_pct": -39.0,
      "rendement_attendu": 12.0,
      "croissance_supposee": -2.0,
-     "croissance_retenue": 8.1
+     "croissance_retenue": 8.1,
+     "sous_palier1": true,
+     "en_zone": false
     },
     {
      "code": "XNGS:FAST",
@@ -712,13 +725,14 @@
      "croissance": 5.5,
      "palier1": 19.12,
      "palier2": 16.73,
-     "en_zone": false,
      "cours": 51.69,
      "valeur": 23.9,
      "ecart_pct": 116.0,
      "rendement_attendu": 5.3,
      "croissance_supposee": 27.4,
-     "croissance_retenue": 5.2
+     "croissance_retenue": 5.2,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "XNGS:FFIV",
@@ -737,13 +751,14 @@
      "croissance": 6.7,
      "palier1": 225.72,
      "palier2": 197.51,
-     "en_zone": false,
      "cours": 387.27,
      "valeur": 282.15,
      "ecart_pct": 37.0,
      "rendement_attendu": 6.9,
      "croissance_supposee": 13.5,
-     "croissance_retenue": 6.7
+     "croissance_retenue": 6.7,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "XNGS:FUTU",
@@ -786,13 +801,14 @@
      "croissance": 8.5,
      "palier1": 273.75,
      "palier2": 239.53,
-     "en_zone": false,
      "cours": 707.59,
      "valeur": 342.19,
      "ecart_pct": 107.0,
      "rendement_attendu": 5.5,
      "croissance_supposee": 28.6,
-     "croissance_retenue": 8.5
+     "croissance_retenue": 8.5,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "XNGS:IESC",
@@ -827,13 +843,14 @@
      "croissance": 14.8,
      "palier1": 42.08,
      "palier2": 36.82,
-     "en_zone": false,
      "cours": 116.45,
      "valeur": 52.6,
      "ecart_pct": 121.0,
      "rendement_attendu": 5.4,
      "croissance_supposee": 30.0,
-     "croissance_retenue": 12.0
+     "croissance_retenue": 12.0,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "XNGS:ISRG",
@@ -924,13 +941,14 @@
      "croissance": 4.0,
      "palier1": 152.3,
      "palier2": 133.26,
-     "en_zone": false,
      "cours": 252.22,
      "valeur": 190.37,
      "ecart_pct": 32.0,
      "rendement_attendu": 7.0,
      "croissance_supposee": 10.0,
-     "croissance_retenue": 3.6
+     "croissance_retenue": 3.6,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "XNGS:LRCX",
@@ -1004,13 +1022,14 @@
      "croissance": 12.1,
      "palier1": 82.48,
      "palier2": 72.17,
-     "en_zone": false,
      "cours": 248.5,
      "valeur": 103.1,
      "ecart_pct": 141.0,
      "rendement_attendu": 5.1,
      "croissance_supposee": 30.0,
-     "croissance_retenue": 12.0
+     "croissance_retenue": 12.0,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "XNGS:MEDP",
@@ -1029,13 +1048,14 @@
      "croissance": 20.1,
      "palier1": 372.5,
      "palier2": 325.94,
-     "en_zone": false,
      "cours": 608.55,
      "valeur": 465.63,
      "ecart_pct": 31.0,
      "rendement_attendu": 7.2,
      "croissance_supposee": 19.2,
-     "croissance_retenue": 12.0
+     "croissance_retenue": 12.0,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "XNGS:MELI",
@@ -1054,13 +1074,14 @@
      "croissance": 38.9,
      "palier1": 691.87,
      "palier2": 605.38,
-     "en_zone": false,
      "cours": 1420.0,
      "valeur": 864.83,
      "ecart_pct": 64.0,
      "rendement_attendu": 6.4,
      "croissance_supposee": 23.8,
-     "croissance_retenue": 12.0
+     "croissance_retenue": 12.0,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "XNGS:META",
@@ -1095,13 +1116,14 @@
      "croissance": 9.5,
      "palier1": 21.16,
      "palier2": 18.51,
-     "en_zone": false,
      "cours": 42.82,
      "valeur": 26.45,
      "ecart_pct": 62.0,
      "rendement_attendu": 6.3,
      "croissance_supposee": 23.3,
-     "croissance_retenue": 9.5
+     "croissance_retenue": 9.5,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "XNGS:MPWR",
@@ -1255,13 +1277,14 @@
      "croissance": 8.7,
      "palier1": 87.31,
      "palier2": 76.39,
-     "en_zone": false,
      "cours": 112.68,
      "valeur": 109.13,
      "ecart_pct": 3.0,
      "rendement_attendu": 8.3,
      "croissance_supposee": 7.1,
-     "croissance_retenue": 6.4
+     "croissance_retenue": 6.4,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "XNGS:PDD",
@@ -1297,13 +1320,14 @@
      "croissance": 6.4,
      "palier1": 86.69,
      "palier2": 75.86,
-     "en_zone": true,
      "cours": 54.56,
      "valeur": 108.37,
      "ecart_pct": -50.0,
      "rendement_attendu": 14.0,
      "croissance_supposee": -5.0,
-     "croissance_retenue": 6.4
+     "croissance_retenue": 6.4,
+     "sous_palier1": true,
+     "en_zone": true
     },
     {
      "code": "XNGS:QCOM",
@@ -1480,13 +1504,14 @@
      "croissance": 6.7,
      "palier1": 397.53,
      "palier2": 347.84,
-     "en_zone": false,
      "cours": 636.55,
      "valeur": 496.91,
      "ecart_pct": 28.0,
      "rendement_attendu": 7.2,
      "croissance_supposee": 8.7,
-     "croissance_retenue": 2.2
+     "croissance_retenue": 2.2,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "XNGS:UTHR",
@@ -1521,13 +1546,14 @@
      "croissance": 7.2,
      "palier1": 99.02,
      "palier2": 86.64,
-     "en_zone": false,
      "cours": 211.29,
      "valeur": 123.78,
      "ecart_pct": 71.0,
      "rendement_attendu": 6.0,
      "croissance_supposee": 14.2,
-     "croissance_retenue": 2.8
+     "croissance_retenue": 2.8,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "XNGS:VRTX",
@@ -1578,13 +1604,14 @@
      "croissance": 4.0,
      "palier1": 172.34,
      "palier2": 150.8,
-     "en_zone": false,
      "cours": 282.51,
      "valeur": 215.43,
      "ecart_pct": 31.0,
      "rendement_attendu": 7.1,
      "croissance_supposee": 11.3,
-     "croissance_retenue": 4.0
+     "croissance_retenue": 4.0,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "XNYS:ANET",
@@ -1603,13 +1630,14 @@
      "croissance": 27.1,
      "palier1": 81.16,
      "palier2": 71.01,
-     "en_zone": false,
      "cours": 188.07,
      "valeur": 101.45,
      "ecart_pct": 85.0,
      "rendement_attendu": 5.9,
      "croissance_supposee": 26.4,
-     "croissance_retenue": 12.0
+     "croissance_retenue": 12.0,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "XNYS:APH",
@@ -1628,13 +1656,14 @@
      "croissance": 22.3,
      "palier1": 50.0,
      "palier2": 43.75,
-     "en_zone": false,
      "cours": 73.26,
      "valeur": 62.5,
      "ecart_pct": 17.0,
      "rendement_attendu": 7.7,
      "croissance_supposee": 15.5,
-     "croissance_retenue": 12.0
+     "croissance_retenue": 12.0,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "XNYS:BX",
@@ -1700,13 +1729,14 @@
      "croissance": 4.3,
      "palier1": 40.82,
      "palier2": 35.71,
-     "en_zone": false,
      "cours": 98.18,
      "valeur": 51.02,
      "ecart_pct": 92.0,
      "rendement_attendu": 5.6,
      "croissance_supposee": 18.5,
-     "croissance_retenue": 4.3
+     "croissance_retenue": 4.3,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "XNYS:CMG",
@@ -1725,13 +1755,14 @@
      "croissance": 11.4,
      "palier1": 20.0,
      "palier2": 17.5,
-     "en_zone": false,
      "cours": 39.4,
      "valeur": 25.0,
      "ecart_pct": 58.0,
      "rendement_attendu": 6.5,
      "croissance_supposee": 24.7,
-     "croissance_retenue": 11.4
+     "croissance_retenue": 11.4,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "XNYS:COR",
@@ -1750,13 +1781,14 @@
      "croissance": 10.4,
      "palier1": 277.76,
      "palier2": 243.04,
-     "en_zone": false,
      "cours": 358.71,
      "valeur": 347.2,
      "ecart_pct": 3.0,
      "rendement_attendu": 8.3,
      "croissance_supposee": 4.4,
-     "croissance_retenue": 3.8
+     "croissance_retenue": 3.8,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "XNYS:CSL",
@@ -1791,13 +1823,14 @@
      "croissance": 4.2,
      "palier1": 60.19,
      "palier2": 52.67,
-     "en_zone": false,
      "cours": 86.33,
      "valeur": 75.24,
      "ecart_pct": 15.0,
      "rendement_attendu": 7.7,
      "croissance_supposee": 7.4,
-     "croissance_retenue": 4.2
+     "croissance_retenue": 4.2,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "XNYS:DECK",
@@ -1816,13 +1849,14 @@
      "croissance": 14.7,
      "palier1": 153.71,
      "palier2": 134.49,
-     "en_zone": true,
      "cours": 74.63,
      "valeur": 192.13,
      "ecart_pct": -61.0,
      "rendement_attendu": 16.6,
      "croissance_supposee": -5.0,
-     "croissance_retenue": 12.0
+     "croissance_retenue": 12.0,
+     "sous_palier1": true,
+     "en_zone": true
     },
     {
      "code": "XNYS:DELL",
@@ -1841,13 +1875,14 @@
      "croissance": 3.5,
      "palier1": 376.08,
      "palier2": 329.07,
-     "en_zone": true,
      "cours": 329.99,
      "valeur": 470.11,
      "ecart_pct": -30.0,
      "rendement_attendu": 11.0,
      "croissance_supposee": -3.6,
-     "croissance_retenue": 3.5
+     "croissance_retenue": 3.5,
+     "sous_palier1": true,
+     "en_zone": false
     },
     {
      "code": "XNYS:DHI",
@@ -1961,13 +1996,14 @@
      "croissance": 5.9,
      "palier1": 236.96,
      "palier2": 207.34,
-     "en_zone": false,
      "cours": 315.58,
      "valeur": 296.21,
      "ecart_pct": 7.0,
      "rendement_attendu": 8.1,
      "croissance_supposee": 6.6,
-     "croissance_retenue": 5.2
+     "croissance_retenue": 5.2,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "XNYS:FIX",
@@ -2025,13 +2061,14 @@
      "croissance": 6.6,
      "palier1": 132.61,
      "palier2": 116.03,
-     "en_zone": true,
      "cours": 99.5,
      "valeur": 165.76,
      "ecart_pct": -40.0,
      "rendement_attendu": 12.3,
      "croissance_supposee": -3.8,
-     "croissance_retenue": 6.6
+     "croissance_retenue": 6.6,
+     "sous_palier1": true,
+     "en_zone": false
     },
     {
      "code": "XNYS:GGG",
@@ -2121,13 +2158,14 @@
      "croissance": 3.9,
      "palier1": 109.5,
      "palier2": 95.81,
-     "en_zone": false,
      "cours": 178.69,
      "valeur": 136.87,
      "ecart_pct": 31.0,
      "rendement_attendu": 7.1,
      "croissance_supposee": 7.8,
-     "croissance_retenue": 0.0
+     "croissance_retenue": 0.0,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "XNYS:HUBB",
@@ -2146,13 +2184,14 @@
      "croissance": 5.7,
      "palier1": 272.11,
      "palier2": 238.1,
-     "en_zone": false,
      "cours": 418.48,
      "valeur": 340.14,
      "ecart_pct": 23.0,
      "rendement_attendu": 7.4,
      "croissance_supposee": 10.4,
-     "croissance_retenue": 5.7
+     "croissance_retenue": 5.7,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "XNYS:IT",
@@ -2171,13 +2210,14 @@
      "croissance": 4.6,
      "palier1": 178.89,
      "palier2": 156.53,
-     "en_zone": false,
      "cours": 181.69,
      "valeur": 223.61,
      "ecart_pct": -19.0,
      "rendement_attendu": 9.9,
      "croissance_supposee": -3.5,
-     "croissance_retenue": 0.6
+     "croissance_retenue": 0.6,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "XNYS:ITT",
@@ -2196,13 +2236,14 @@
      "croissance": 9.6,
      "palier1": 90.81,
      "palier2": 79.45,
-     "en_zone": false,
      "cours": 221.07,
      "valeur": 113.51,
      "ecart_pct": 95.0,
      "rendement_attendu": 5.7,
      "croissance_supposee": 25.2,
-     "croissance_retenue": 9.6
+     "croissance_retenue": 9.6,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "XNYS:ITW",
@@ -2301,13 +2342,14 @@
      "croissance": 13.8,
      "palier1": 435.1,
      "palier2": 380.71,
-     "en_zone": false,
      "cours": 663.34,
      "valeur": 543.87,
      "ecart_pct": 22.0,
      "rendement_attendu": 7.5,
      "croissance_supposee": 17.3,
-     "croissance_retenue": 12.0
+     "croissance_retenue": 12.0,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "XNYS:MCK",
@@ -2326,13 +2368,14 @@
      "croissance": 13.4,
      "palier1": 890.89,
      "palier2": 779.52,
-     "en_zone": false,
      "cours": 1081.65,
      "valeur": 1113.61,
      "ecart_pct": -3.0,
      "rendement_attendu": 8.7,
      "croissance_supposee": 11.2,
-     "croissance_retenue": 11.8
+     "croissance_retenue": 11.8,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "XNYS:MCO",
@@ -2351,13 +2394,14 @@
      "croissance": 12.2,
      "palier1": 348.29,
      "palier2": 304.75,
-     "en_zone": false,
      "cours": 476.13,
      "valeur": 435.36,
      "ecart_pct": 9.0,
      "rendement_attendu": 8.0,
      "croissance_supposee": 14.4,
-     "croissance_retenue": 12.0
+     "croissance_retenue": 12.0,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "XNYS:MLI",
@@ -2392,13 +2436,14 @@
      "croissance": 3.1,
      "palier1": 14.61,
      "palier2": 12.79,
-     "en_zone": false,
      "cours": 139.48,
      "valeur": 18.27,
      "ecart_pct": 664.0,
      "rendement_attendu": 3.3,
      "croissance_supposee": 30.0,
-     "croissance_retenue": 3.1
+     "croissance_retenue": 3.1,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "XNYS:MTD",
@@ -2505,13 +2550,14 @@
      "croissance": 8.0,
      "palier1": 307.37,
      "palier2": 268.95,
-     "en_zone": false,
      "cours": 381.82,
      "valeur": 384.22,
      "ecart_pct": -1.0,
      "rendement_attendu": 8.5,
      "croissance_supposee": 7.9,
-     "croissance_retenue": 8.0
+     "croissance_retenue": 8.0,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "XNYS:RMD",
@@ -2530,13 +2576,14 @@
      "croissance": 10.2,
      "palier1": 220.36,
      "palier2": 192.81,
-     "en_zone": false,
      "cours": 231.33,
      "valeur": 275.45,
      "ecart_pct": -16.0,
      "rendement_attendu": 9.6,
      "croissance_supposee": 6.4,
-     "croissance_retenue": 10.2
+     "croissance_retenue": 10.2,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "XNYS:ROK",
@@ -2571,13 +2618,14 @@
      "croissance": 11.7,
      "palier1": 22.71,
      "palier2": 19.87,
-     "en_zone": false,
      "cours": 36.46,
      "valeur": 28.39,
      "ecart_pct": 28.0,
      "rendement_attendu": 7.3,
      "croissance_supposee": 18.5,
-     "croissance_retenue": 11.7
+     "croissance_retenue": 11.7,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "XNYS:RS",
@@ -2691,13 +2739,14 @@
      "croissance": 6.5,
      "palier1": 82.18,
      "palier2": 71.91,
-     "en_zone": false,
      "cours": 133.01,
      "valeur": 102.73,
      "ecart_pct": 29.0,
      "rendement_attendu": 7.2,
      "croissance_supposee": 14.1,
-     "croissance_retenue": 6.5
+     "croissance_retenue": 6.5,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "XNYS:TPL",
@@ -2732,13 +2781,14 @@
      "croissance": 6.3,
      "palier1": 122.1,
      "palier2": 106.84,
-     "en_zone": true,
      "cours": 119.97,
      "valeur": 152.62,
      "ecart_pct": -21.0,
      "rendement_attendu": 10.0,
      "croissance_supposee": 0.4,
-     "croissance_retenue": 6.3
+     "croissance_retenue": 6.3,
+     "sous_palier1": true,
+     "en_zone": false
     },
     {
      "code": "XNYS:UI",
@@ -2773,13 +2823,14 @@
      "croissance": 6.6,
      "palier1": 37.29,
      "palier2": 32.63,
-     "en_zone": false,
      "cours": 79.19,
      "valeur": 46.62,
      "ecart_pct": 70.0,
      "rendement_attendu": 6.1,
      "croissance_supposee": 19.9,
-     "croissance_retenue": 5.0
+     "croissance_retenue": 5.0,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "XNYS:UNP",
@@ -2814,13 +2865,14 @@
      "croissance": 11.3,
      "palier1": 272.35,
      "palier2": 238.3,
-     "en_zone": false,
      "cours": 430.51,
      "valeur": 340.43,
      "ecart_pct": 26.0,
      "rendement_attendu": 7.3,
      "croissance_supposee": 16.1,
-     "croissance_retenue": 11.1
+     "croissance_retenue": 11.1,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "XNYS:VLO",
@@ -2855,13 +2907,14 @@
      "croissance": 4.2,
      "palier1": 63.47,
      "palier2": 55.53,
-     "en_zone": false,
      "cours": 115.52,
      "valeur": 79.33,
      "ecart_pct": 46.0,
      "rendement_attendu": 6.6,
      "croissance_supposee": 12.4,
-     "croissance_retenue": 3.9
+     "croissance_retenue": 3.9,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "XNYS:WAT",
@@ -2928,13 +2981,14 @@
      "croissance": 7.2,
      "palier1": 216.95,
      "palier2": 189.83,
-     "en_zone": false,
      "cours": 347.93,
      "valeur": 271.18,
      "ecart_pct": 28.0,
      "rendement_attendu": 7.2,
      "croissance_supposee": 14.3,
-     "croissance_retenue": 7.2
+     "croissance_retenue": 7.2,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "XNYS:ZTS",
@@ -3164,13 +3218,14 @@
      "croissance": 12.8,
      "palier1": 98.43,
      "palier2": 86.13,
-     "en_zone": false,
      "cours": 226.57,
      "valeur": 123.04,
      "ecart_pct": 84.0,
      "rendement_attendu": 5.9,
      "croissance_supposee": 30.0,
-     "croissance_retenue": 12.0
+     "croissance_retenue": 12.0,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "XTSE:IGM",
@@ -6722,13 +6777,14 @@
      "croissance": 4.4,
      "palier1": 203.51,
      "palier2": 178.08,
-     "en_zone": true,
      "cours": 153.67,
      "valeur": 254.39,
      "ecart_pct": -40.0,
      "rendement_attendu": 12.3,
      "croissance_supposee": -5.0,
-     "croissance_retenue": 4.4
+     "croissance_retenue": 4.4,
+     "sous_palier1": true,
+     "en_zone": false
     },
     {
      "code": "YF:CRS",
@@ -9527,13 +9583,14 @@
      "croissance": 28.4,
      "palier1": 82.43,
      "palier2": 72.13,
-     "en_zone": false,
      "cours": 100.88,
      "valeur": 103.04,
      "ecart_pct": -2.0,
      "rendement_attendu": 8.6,
      "croissance_supposee": 11.5,
-     "croissance_retenue": 12.0
+     "croissance_retenue": 12.0,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "YF:HAS",
@@ -37658,13 +37715,14 @@
      "croissance": 34.7,
      "palier1": 2.88,
      "palier2": 2.52,
-     "en_zone": false,
      "cours": 327.5,
      "valeur": 3.6,
      "ecart_pct": 8998.0,
      "rendement_attendu": null,
      "croissance_supposee": 30.0,
-     "croissance_retenue": 12.0
+     "croissance_retenue": 12.0,
+     "sous_palier1": false,
+     "en_zone": false
     },
     {
      "code": "YF:TEM.L",
@@ -39455,7 +39513,7 @@
    "cours": 153.67,
    "palier1": 203.51,
    "palier2": 178.08,
-   "en_zone": true,
+   "en_zone": false,
    "courtage": "New York (8,50 EUR jusqu a 10 000 EUR)",
    "liste": "univers_cto"
   },
@@ -39539,17 +39597,6 @@
    "liste": "cto_hors_pea_plus_10Md_us_uk_suisse_canada"
   },
   {
-   "code": "XNGS:EXPE",
-   "nom": "Expedia Group, Inc.",
-   "cours": 248.29,
-   "palier1": 323.92,
-   "palier2": 283.43,
-   "courtage": "New York (8,50 EUR jusqu a 10 000 EUR)",
-   "roic": 29.2,
-   "cash": 229.0,
-   "liste": "cto_hors_pea_plus_10Md_us_uk_suisse_canada"
-  },
-  {
    "code": "XNGS:PYPL",
    "nom": "PayPal Holdings, Inc.",
    "cours": 54.56,
@@ -39570,50 +39617,6 @@
    "roic": 96.7,
    "cash": 101.0,
    "liste": "cto_hors_pea_plus_10Md_us_uk_suisse_canada"
-  },
-  {
-   "code": "XNYS:DELL",
-   "nom": "Dell Technologies Inc.",
-   "cours": 329.99,
-   "palier1": 376.08,
-   "palier2": 329.07,
-   "courtage": "New York (8,50 EUR jusqu a 10 000 EUR)",
-   "roic": 29.1,
-   "cash": 83.0,
-   "liste": "cto_hors_pea_plus_10Md_us_uk_suisse_canada"
-  },
-  {
-   "code": "XNYS:GDDY",
-   "nom": "GoDaddy Inc.",
-   "cours": 99.5,
-   "palier1": 132.61,
-   "palier2": 116.03,
-   "courtage": "New York (8,50 EUR jusqu a 10 000 EUR)",
-   "roic": 21.9,
-   "cash": 100.0,
-   "liste": "cto_hors_pea_plus_10Md_us_uk_suisse_canada"
-  },
-  {
-   "code": "XNYS:TPR",
-   "nom": "Tapestry, Inc.",
-   "cours": 119.97,
-   "palier1": 122.1,
-   "palier2": 106.84,
-   "courtage": "New York (8,50 EUR jusqu a 10 000 EUR)",
-   "roic": 18.2,
-   "cash": 130.0,
-   "liste": "cto_hors_pea_plus_10Md_us_uk_suisse_canada"
-  },
-  {
-   "code": "YF:CROX",
-   "nom": "Crocs, Inc.",
-   "cours": 153.67,
-   "palier1": 203.51,
-   "palier2": 178.08,
-   "courtage": "New York (8,50 EUR jusqu a 10 000 EUR)",
-   "roic": 24.2,
-   "cash": 126.0,
-   "liste": "univers_cto"
   }
  ]
 }
