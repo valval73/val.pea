@@ -1,25 +1,25 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-20",
  "alertes": [
   {
    "t": "MC",
    "type": "revision",
-   "txt": "bénéfice attendu (exercice suivant) révisé de -7.9 % en 90 jours (25.311 → 23.315)"
+   "txt": "bénéfice attendu (exercice suivant) révisé de -6.9 % en 90 jours (25.011 → 23.297)"
   },
   {
    "t": "RMS",
    "type": "revision",
-   "txt": "bénéfice attendu (exercice suivant) révisé de -7.4 % en 90 jours (50.843 → 47.098)"
+   "txt": "bénéfice attendu (exercice suivant) révisé de -8.0 % en 90 jours (50.625 → 46.59)"
   },
   {
    "t": "KER",
    "type": "revision",
-   "txt": "bénéfice attendu (exercice suivant) révisé de -12.6 % en 90 jours (9.926 → 8.675)"
+   "txt": "bénéfice attendu (exercice suivant) révisé de -13.9 % en 90 jours (9.947 → 8.56)"
   },
   {
    "t": "RNO",
    "type": "revision",
-   "txt": "bénéfice attendu (exercice suivant) révisé de -8.7 % en 90 jours (6.748 → 6.158)"
+   "txt": "bénéfice attendu (exercice suivant) révisé de -8.5 % en 90 jours (6.73 → 6.158)"
   },
   {
    "t": "VIV",
@@ -29,7 +29,17 @@
   {
    "t": "MT",
    "type": "revision",
-   "txt": "bénéfice attendu (exercice suivant) révisé de -5.2 % en 90 jours (7.583 → 7.192)"
+   "txt": "bénéfice attendu (exercice suivant) révisé de -5.7 % en 90 jours (7.627 → 7.19)"
+  },
+  {
+   "t": "COFA",
+   "type": "revision",
+   "txt": "bénéfice attendu (exercice suivant) révisé de -8.7 % en 90 jours (1.6 → 1.461)"
+  },
+  {
+   "t": "MERY",
+   "type": "revision",
+   "txt": "bénéfice attendu (exercice suivant) révisé de -6.3 % en 90 jours (1.339 → 1.254)"
   },
   {
    "t": "ALO",
@@ -54,27 +64,27 @@
   {
    "t": "PRX",
    "type": "revision",
-   "txt": "bénéfice attendu (exercice suivant) révisé de -5.4 % en 90 jours (4.307 → 4.077)"
+   "txt": "bénéfice attendu (exercice suivant) révisé de -5.3 % en 90 jours (4.307 → 4.08)"
   },
   {
    "t": "SIEMENS",
    "type": "revision",
-   "txt": "bénéfice attendu (exercice suivant) révisé de -10.9 % en 90 jours (14.977 → 13.344)"
+   "txt": "bénéfice attendu (exercice suivant) révisé de -11.3 % en 90 jours (15.044 → 13.343)"
   },
   {
    "t": "EIFFAGE",
    "type": "revision",
-   "txt": "bénéfice attendu (exercice suivant) révisé de -6.0 % en 90 jours (12.564 → 11.81)"
+   "txt": "bénéfice attendu (exercice suivant) révisé de -6.2 % en 90 jours (12.493 → 11.718)"
   },
   {
    "t": "VALO",
    "type": "revision",
-   "txt": "bénéfice attendu (exercice suivant) révisé de -7.1 % en 90 jours (2.044 → 1.899)"
+   "txt": "bénéfice attendu (exercice suivant) révisé de -11.4 % en 90 jours (2.044 → 1.81)"
   },
   {
    "t": "PLUXEE",
    "type": "revision",
-   "txt": "bénéfice attendu (exercice suivant) révisé de -10.1 % en 90 jours (1.665 → 1.496)"
+   "txt": "bénéfice attendu (exercice suivant) révisé de -11.3 % en 90 jours (1.682 → 1.493)"
   },
   {
    "t": "OPM",
@@ -87,11 +97,6 @@
    "txt": "bénéfice attendu (exercice suivant) révisé de -7.2 % en 90 jours (16.993 → 15.773)"
   },
   {
-   "t": "ELIOR",
-   "type": "revision",
-   "txt": "bénéfice attendu (exercice suivant) révisé de -7.2 % en 90 jours (0.386 → 0.359)"
-  },
-  {
    "t": "HIPAY",
    "type": "revision",
    "txt": "bénéfice attendu (exercice suivant) révisé de -51.0 % en 90 jours (0.49 → 0.24)"
@@ -99,12 +104,12 @@
   {
    "t": "SYENSQO",
    "type": "revision",
-   "txt": "bénéfice attendu (exercice suivant) révisé de -5.1 % en 90 jours (4.433 → 4.209)"
+   "txt": "bénéfice attendu (exercice suivant) révisé de -5.2 % en 90 jours (4.433 → 4.202)"
   },
   {
    "t": "NEXTY",
    "type": "revision",
-   "txt": "bénéfice attendu (exercice suivant) révisé de -82.3 % en 90 jours (0.226 → 0.04)"
+   "txt": "bénéfice attendu (exercice suivant) révisé de -86.7 % en 90 jours (0.226 → 0.03)"
   },
   {
    "t": "SELENV",
@@ -139,7 +144,7 @@
   {
    "t": "ERA",
    "type": "revision",
-   "txt": "bénéfice attendu (exercice suivant) révisé de -45.4 % en 90 jours (1.967 → 1.075)"
+   "txt": "bénéfice attendu (exercice suivant) révisé de -34.5 % en 90 jours (1.967 → 1.289)"
   },
   {
    "t": "FDJU",
@@ -159,7 +164,7 @@
   {
    "t": "TFI",
    "type": "revision",
-   "txt": "bénéfice attendu (exercice suivant) révisé de -14.4 % en 90 jours (0.519 → 0.444)"
+   "txt": "bénéfice attendu (exercice suivant) révisé de -14.0 % en 90 jours (0.519 → 0.446)"
   },
   {
    "t": "TKO",
@@ -169,17 +174,22 @@
   {
    "t": "NEM",
    "type": "revision",
-   "txt": "bénéfice attendu (exercice suivant) révisé de -5.0 % en 90 jours (2.91 → 2.764)"
+   "txt": "bénéfice attendu (exercice suivant) révisé de -5.0 % en 90 jours (2.91 → 2.765)"
+  },
+  {
+   "t": "MONC",
+   "type": "revision",
+   "txt": "bénéfice attendu (exercice suivant) révisé de -6.5 % en 90 jours (2.573 → 2.404)"
   },
   {
    "t": "RHM",
    "type": "revision",
-   "txt": "bénéfice attendu (exercice suivant) révisé de -13.6 % en 90 jours (53.679 → 46.384)"
+   "txt": "bénéfice attendu (exercice suivant) révisé de -13.6 % en 90 jours (53.511 → 46.241)"
   },
   {
    "t": "DSV",
    "type": "revision",
-   "txt": "bénéfice attendu (exercice suivant) révisé de -7.0 % en 90 jours (84.393 → 78.496)"
+   "txt": "bénéfice attendu (exercice suivant) révisé de -6.6 % en 90 jours (84.312 → 78.753)"
   },
   {
    "t": "KRN",
@@ -219,7 +229,7 @@
   {
    "t": "HEMST",
    "type": "revision",
-   "txt": "bénéfice attendu (exercice suivant) révisé de -27.2 % en 90 jours (6.531 → 4.755)"
+   "txt": "bénéfice attendu (exercice suivant) révisé de -24.0 % en 90 jours (6.15 → 4.676)"
   },
   {
    "t": "NORCOOL",
@@ -229,7 +239,7 @@
   {
    "t": "RYAIR",
    "type": "revision",
-   "txt": "bénéfice attendu (exercice suivant) révisé de -18.5 % en 90 jours (1.861 → 1.517)"
+   "txt": "bénéfice attendu (exercice suivant) révisé de -12.0 % en 90 jours (1.82 → 1.601)"
   },
   {
    "t": "AEGNAT",
@@ -244,22 +254,17 @@
   {
    "t": "DIAWA",
    "type": "revision",
-   "txt": "bénéfice attendu (exercice suivant) révisé de -8.7 % en 90 jours (10.201 → 9.314)"
-  },
-  {
-   "t": "EPROL",
-   "type": "revision",
-   "txt": "bénéfice attendu (exercice suivant) révisé de -5.0 % en 90 jours (6.91 → 6.564)"
+   "txt": "bénéfice attendu (exercice suivant) révisé de -8.9 % en 90 jours (10.098 → 9.2)"
   },
   {
    "t": "GBFDE",
    "type": "revision",
-   "txt": "bénéfice attendu (exercice suivant) révisé de -22.3 % en 90 jours (6.992 → 5.43)"
+   "txt": "bénéfice attendu (exercice suivant) révisé de -24.6 % en 90 jours (6.726 → 5.068)"
   },
   {
    "t": "HACKST",
    "type": "revision",
-   "txt": "bénéfice attendu (exercice suivant) révisé de -16.0 % en 90 jours (0.861 → 0.723)"
+   "txt": "bénéfice attendu (exercice suivant) révisé de -16.8 % en 90 jours (0.861 → 0.717)"
   },
   {
    "t": "MCAPST",
@@ -269,7 +274,7 @@
   {
    "t": "OROXMI",
    "type": "revision",
-   "txt": "bénéfice attendu (exercice suivant) révisé de -9.0 % en 90 jours (1.499 → 1.365)"
+   "txt": "bénéfice attendu (exercice suivant) révisé de -14.5 % en 90 jours (1.482 → 1.267)"
   },
   {
    "t": "PENOL",
@@ -279,12 +284,12 @@
   {
    "t": "TUI1DE",
    "type": "revision",
-   "txt": "bénéfice attendu (exercice suivant) révisé de -5.7 % en 90 jours (1.588 → 1.498)"
+   "txt": "bénéfice attendu (exercice suivant) révisé de -6.6 % en 90 jours (1.588 → 1.483)"
   },
   {
    "t": "VOSDE",
    "type": "revision",
-   "txt": "bénéfice attendu (exercice suivant) révisé de -19.7 % en 90 jours (4.166 → 3.347)"
+   "txt": "bénéfice attendu (exercice suivant) révisé de -19.4 % en 90 jours (4.153 → 3.347)"
   },
   {
    "t": "FFIV",
@@ -294,32 +299,37 @@
   {
    "t": "MELI",
    "type": "revision",
-   "txt": "bénéfice attendu (exercice suivant) révisé de -7.9 % en 90 jours (56.074 → 51.629)"
+   "txt": "bénéfice attendu (exercice suivant) révisé de -7.4 % en 90 jours (55.768 → 51.629)"
   },
   {
    "t": "TXRH",
    "type": "revision",
-   "txt": "bénéfice attendu (exercice suivant) révisé de -5.0 % en 90 jours (7.79 → 7.398)"
+   "txt": "bénéfice attendu (exercice suivant) révisé de -5.0 % en 90 jours (7.794 → 7.405)"
   },
   {
    "t": "MRK",
    "type": "revision",
-   "txt": "bénéfice attendu (exercice suivant) révisé de -6.6 % en 90 jours (9.551 → 8.921)"
+   "txt": "bénéfice attendu (exercice suivant) révisé de -7.1 % en 90 jours (9.551 → 8.869)"
   },
   {
    "t": "ROL",
    "type": "revision",
-   "txt": "bénéfice attendu (exercice suivant) révisé de -5.3 % en 90 jours (1.301 → 1.231)"
+   "txt": "bénéfice attendu (exercice suivant) révisé de -5.3 % en 90 jours (1.301 → 1.232)"
   },
   {
    "t": "ABEV",
    "type": "revision",
-   "txt": "bénéfice attendu (exercice suivant) révisé de -5.7 % en 90 jours (0.214 → 0.202)"
+   "txt": "bénéfice attendu (exercice suivant) révisé de -6.2 % en 90 jours (0.215 → 0.201)"
   },
   {
    "t": "BKR",
    "type": "revision",
-   "txt": "bénéfice attendu (exercice suivant) révisé de -9.9 % en 90 jours (3.114 → 2.806)"
+   "txt": "bénéfice attendu (exercice suivant) révisé de -8.8 % en 90 jours (3.111 → 2.839)"
+  },
+  {
+   "t": "CNM",
+   "type": "revision",
+   "txt": "bénéfice attendu (exercice suivant) révisé de -5.0 % en 90 jours (3.502 → 3.325)"
   },
   {
    "t": "IDCC",
@@ -329,17 +339,17 @@
   {
    "t": "LDOS",
    "type": "revision",
-   "txt": "bénéfice attendu (exercice suivant) révisé de -7.6 % en 90 jours (12.75 → 11.783)"
+   "txt": "bénéfice attendu (exercice suivant) révisé de -7.7 % en 90 jours (12.75 → 11.771)"
   },
   {
    "t": "NTES",
    "type": "revision",
-   "txt": "bénéfice attendu (exercice suivant) révisé de -5.1 % en 90 jours (72.162 → 68.474)"
+   "txt": "bénéfice attendu (exercice suivant) révisé de -5.1 % en 90 jours (72.136 → 68.433)"
   },
   {
    "t": "NXT",
    "type": "revision",
-   "txt": "bénéfice attendu (exercice suivant) révisé de -5.4 % en 90 jours (5.777 → 5.464)"
+   "txt": "bénéfice attendu (exercice suivant) révisé de -7.2 % en 90 jours (5.777 → 5.361)"
   },
   {
    "t": "SFM",
@@ -347,14 +357,9 @@
    "txt": "bénéfice attendu (exercice suivant) révisé de -29.9 % en 90 jours (5.951 → 4.17)"
   },
   {
-   "t": "WFRD",
-   "type": "revision",
-   "txt": "bénéfice attendu (exercice suivant) révisé de -5.1 % en 90 jours (7.059 → 6.696)"
-  },
-  {
    "t": "ARYNSW",
    "type": "revision",
-   "txt": "bénéfice attendu (exercice suivant) révisé de -12.6 % en 90 jours (5.316 → 4.645)"
+   "txt": "bénéfice attendu (exercice suivant) révisé de -11.1 % en 90 jours (5.12 → 4.551)"
   },
   {
    "t": "ASR",
@@ -364,12 +369,12 @@
   {
    "t": "IBP",
    "type": "revision",
-   "txt": "bénéfice attendu (exercice suivant) révisé de -7.8 % en 90 jours (11.391 → 10.505)"
+   "txt": "bénéfice attendu (exercice suivant) révisé de -7.9 % en 90 jours (11.412 → 10.515)"
   },
   {
    "t": "QCOM",
    "type": "revision",
-   "txt": "bénéfice attendu (exercice suivant) révisé de -6.6 % en 90 jours (13.006 → 12.143)"
+   "txt": "bénéfice attendu (exercice suivant) révisé de -6.3 % en 90 jours (12.954 → 12.143)"
   },
   {
    "t": "DLB",
@@ -437,33 +442,33 @@
  "eps": {
   "MC": {
    "periode": "+1y",
-   "bpa": 23.315,
-   "bpa_90j": 25.311,
-   "var": -7.9
+   "bpa": 23.297,
+   "bpa_90j": 25.011,
+   "var": -6.9
   },
   "AI": {
    "periode": "+1y",
-   "bpa": 7.16,
-   "bpa_90j": 7.18,
-   "var": -0.3
+   "bpa": 7.163,
+   "bpa_90j": 7.129,
+   "var": 0.5
   },
   "OR": {
    "periode": "+1y",
-   "bpa": 15.332,
+   "bpa": 15.374,
    "bpa_90j": 14.899,
-   "var": 2.9
+   "var": 3.2
   },
   "RMS": {
    "periode": "+1y",
-   "bpa": 47.098,
-   "bpa_90j": 50.843,
-   "var": -7.4
+   "bpa": 46.59,
+   "bpa_90j": 50.625,
+   "var": -8.0
   },
   "SAN": {
    "periode": "+1y",
-   "bpa": 9.393,
-   "bpa_90j": 9.078,
-   "var": 3.5
+   "bpa": 9.407,
+   "bpa_90j": 9.077,
+   "var": 3.6
   },
   "TTE": {
    "periode": "+1y",
@@ -479,14 +484,14 @@
   },
   "SU": {
    "periode": "+1y",
-   "bpa": 12.561,
-   "bpa_90j": 12.118,
-   "var": 3.7
+   "bpa": 12.603,
+   "bpa_90j": 12.196,
+   "var": 3.3
   },
   "AXA": {
    "periode": "+1y",
    "bpa": 4.491,
-   "bpa_90j": 4.471,
+   "bpa_90j": 4.475,
    "var": 0.4
   },
   "BNP": {
@@ -498,62 +503,62 @@
   "ACA": {
    "periode": "+1y",
    "bpa": 2.458,
-   "bpa_90j": 2.487,
+   "bpa_90j": 2.489,
    "var": -1.2
   },
   "GLE": {
    "periode": "+1y",
    "bpa": 9.301,
-   "bpa_90j": 9.014,
-   "var": 3.2
+   "bpa_90j": 9.033,
+   "var": 3.0
   },
   "AIR": {
    "periode": "+1y",
-   "bpa": 8.523,
+   "bpa": 8.492,
    "bpa_90j": 8.712,
-   "var": -2.2
+   "var": -2.5
   },
   "KER": {
    "periode": "+1y",
-   "bpa": 8.675,
-   "bpa_90j": 9.926,
-   "var": -12.6
+   "bpa": 8.56,
+   "bpa_90j": 9.947,
+   "var": -13.9
   },
   "PUB": {
    "periode": "+1y",
-   "bpa": 8.699,
-   "bpa_90j": 8.583,
-   "var": 1.4
+   "bpa": 8.72,
+   "bpa_90j": 8.534,
+   "var": 2.2
   },
   "ORA": {
    "periode": "+1y",
-   "bpa": 1.094,
-   "bpa_90j": 1.143,
-   "var": -4.3
+   "bpa": 1.121,
+   "bpa_90j": 1.142,
+   "var": -1.8
   },
   "VIE": {
    "periode": "+1y",
-   "bpa": 2.631,
+   "bpa": 2.614,
    "bpa_90j": 2.616,
-   "var": 0.6
+   "var": -0.1
   },
   "RNO": {
    "periode": "+1y",
    "bpa": 6.158,
-   "bpa_90j": 6.748,
-   "var": -8.7
+   "bpa_90j": 6.73,
+   "var": -8.5
   },
   "SGO": {
    "periode": "+1y",
-   "bpa": 6.566,
-   "bpa_90j": 6.826,
-   "var": -3.8
+   "bpa": 6.468,
+   "bpa_90j": 6.789,
+   "var": -4.7
   },
   "CAP": {
    "periode": "+1y",
-   "bpa": 10.702,
-   "bpa_90j": 10.563,
-   "var": 1.3
+   "bpa": 10.683,
+   "bpa_90j": 10.566,
+   "var": 1.1
   },
   "DG": {
    "periode": "+1y",
@@ -569,39 +574,39 @@
   },
   "RI": {
    "periode": "+1y",
-   "bpa": 5.899,
-   "bpa_90j": 5.93,
-   "var": -0.5
+   "bpa": 5.868,
+   "bpa_90j": 5.933,
+   "var": -1.1
   },
   "LR": {
    "periode": "+1y",
-   "bpa": 7.144,
-   "bpa_90j": 6.774,
-   "var": 5.5
+   "bpa": 7.237,
+   "bpa_90j": 6.809,
+   "var": 6.3
   },
   "WLN": {
    "periode": "+1y",
    "bpa": 3.724,
-   "bpa_90j": 3.416,
-   "var": 9.0
+   "bpa_90j": 3.41,
+   "var": 9.2
   },
   "DSY": {
    "periode": "+1y",
-   "bpa": 1.451,
+   "bpa": 1.455,
    "bpa_90j": 1.405,
-   "var": 3.3
+   "var": 3.6
   },
   "STM": {
    "periode": "+1y",
    "bpa": 2.644,
    "bpa_90j": 2.581,
-   "var": 2.5
+   "var": 2.4
   },
   "EL": {
    "periode": "+1y",
-   "bpa": 7.88,
-   "bpa_90j": 8.114,
-   "var": -2.9
+   "bpa": 7.749,
+   "bpa_90j": 8.079,
+   "var": -4.1
   },
   "ML": {
    "periode": "+1y",
@@ -611,27 +616,27 @@
   },
   "ENGI": {
    "periode": "+1y",
-   "bpa": 2.162,
+   "bpa": 2.174,
    "bpa_90j": 2.109,
-   "var": 2.5
+   "var": 3.1
   },
   "MT": {
    "periode": "+1y",
-   "bpa": 7.192,
-   "bpa_90j": 7.583,
-   "var": -5.2
+   "bpa": 7.19,
+   "bpa_90j": 7.627,
+   "var": -5.7
   },
   "URW": {
    "periode": "+1y",
-   "bpa": 9.378,
+   "bpa": 9.355,
    "bpa_90j": 9.415,
-   "var": -0.4
+   "var": -0.6
   },
   "SW": {
    "periode": "+1y",
-   "bpa": 4.101,
-   "bpa_90j": 4.011,
-   "var": 2.2
+   "bpa": 4.113,
+   "bpa_90j": 4.017,
+   "var": 2.4
   },
   "TEP": {
    "periode": "+1y",
@@ -647,21 +652,21 @@
   },
   "GTT": {
    "periode": "+1y",
-   "bpa": 12.258,
-   "bpa_90j": 12.086,
-   "var": 1.4
+   "bpa": 12.25,
+   "bpa_90j": 12.107,
+   "var": 1.2
   },
   "COFA": {
    "periode": "+1y",
-   "bpa": 1.546,
+   "bpa": 1.461,
    "bpa_90j": 1.6,
-   "var": -3.4
+   "var": -8.7
   },
   "MERY": {
    "periode": "+1y",
-   "bpa": 1.304,
+   "bpa": 1.254,
    "bpa_90j": 1.339,
-   "var": -2.6
+   "var": -6.3
   },
   "JXS": {
    "periode": "+1y",
@@ -677,15 +682,15 @@
   },
   "NEXANS": {
    "periode": "+1y",
-   "bpa": 9.289,
+   "bpa": 9.35,
    "bpa_90j": 9.187,
-   "var": 1.1
+   "var": 1.8
   },
   "DASSAV": {
    "periode": "+1y",
-   "bpa": 18.495,
-   "bpa_90j": 18.873,
-   "var": -2.0
+   "bpa": 18.56,
+   "bpa_90j": 18.867,
+   "var": -1.6
   },
   "ALO": {
    "periode": "+1y",
@@ -695,9 +700,9 @@
   },
   "ELIS": {
    "periode": "+1y",
-   "bpa": 2.174,
-   "bpa_90j": 2.193,
-   "var": -0.8
+   "bpa": 2.177,
+   "bpa_90j": 2.191,
+   "var": -0.7
   },
   "SEB": {
    "periode": "+1y",
@@ -707,9 +712,9 @@
   },
   "ERF": {
    "periode": "+1y",
-   "bpa": 4.766,
-   "bpa_90j": 4.699,
-   "var": 1.4
+   "bpa": 4.772,
+   "bpa_90j": 4.677,
+   "var": 2.0
   },
   "IPSOS": {
    "periode": "+1y",
@@ -737,9 +742,9 @@
   },
   "LNA": {
    "periode": "+1y",
-   "bpa": 3.24,
+   "bpa": 3.19,
    "bpa_90j": 3.294,
-   "var": -1.6
+   "var": -3.2
   },
   "SOP": {
    "periode": "+1y",
@@ -755,21 +760,21 @@
   },
   "AF": {
    "periode": "+1y",
-   "bpa": 4.877,
-   "bpa_90j": 4.432,
-   "var": 10.0
+   "bpa": 4.932,
+   "bpa_90j": 4.625,
+   "var": 6.6
   },
   "BN": {
    "periode": "+1y",
-   "bpa": 4.194,
+   "bpa": 4.185,
    "bpa_90j": 4.224,
-   "var": -0.7
+   "var": -0.9
   },
   "CA": {
    "periode": "+1y",
-   "bpa": 1.798,
+   "bpa": 1.791,
    "bpa_90j": 1.871,
-   "var": -3.9
+   "var": -4.3
   },
   "HO": {
    "periode": "+1y",
@@ -779,9 +784,9 @@
   },
   "ATO": {
    "periode": "+1y",
-   "bpa": 5.125,
+   "bpa": 5.425,
    "bpa_90j": 3.881,
-   "var": 32.1
+   "var": 39.8
   },
   "DBG": {
    "periode": "+1y",
@@ -797,63 +802,63 @@
   },
   "ASML": {
    "periode": "+1y",
-   "bpa": 56.982,
-   "bpa_90j": 51.71,
-   "var": 10.2
+   "bpa": 57.027,
+   "bpa_90j": 51.722,
+   "var": 10.3
   },
   "PRX": {
    "periode": "+1y",
-   "bpa": 4.077,
+   "bpa": 4.08,
    "bpa_90j": 4.307,
-   "var": -5.4
+   "var": -5.3
   },
   "ADYEN": {
    "periode": "+1y",
-   "bpa": 44.858,
-   "bpa_90j": 46.732,
-   "var": -4.0
+   "bpa": 44.805,
+   "bpa_90j": 46.733,
+   "var": -4.1
   },
   "HEIA": {
    "periode": "+1y",
-   "bpa": 5.712,
-   "bpa_90j": 5.717,
-   "var": -0.1
+   "bpa": 5.651,
+   "bpa_90j": 5.721,
+   "var": -1.2
   },
   "NOVO": {
    "periode": "+1y",
-   "bpa": 22.748,
-   "bpa_90j": 21.859,
-   "var": 4.1
+   "bpa": 22.679,
+   "bpa_90j": 21.806,
+   "var": 4.0
   },
   "RACE": {
    "periode": "+1y",
-   "bpa": 11.135,
+   "bpa": 11.07,
    "bpa_90j": 11.003,
-   "var": 1.2
+   "var": 0.6
   },
   "SAP": {
    "periode": "+1y",
-   "bpa": 8.443,
+   "bpa": 8.461,
    "bpa_90j": 8.365,
-   "var": 0.9
+   "var": 1.1
   },
   "SIEMENS": {
    "periode": "+1y",
-   "bpa": 13.344,
-   "bpa_90j": 14.977,
-   "var": -10.9
+   "bpa": 13.343,
+   "bpa_90j": 15.044,
+   "var": -11.3
   },
   "ALV": {
    "periode": "+1y",
-   "bpa": 33.258,
-   "bpa_90j": 33.518,
-   "var": -0.8
+   "bpa": 33.401,
+   "bpa_90j": 33.451,
+   "var": -0.1
   },
   "BIOM": {
    "periode": "+1y",
-   "bpa": 4.672,
-   "bpa_90j": 4.658,
-   "var": 0.3
+   "bpa": 4.673,
+   "bpa_90j": 4.656,
+   "var": 0.4
   },
   "KLPI": {
    "periode": "+1y",
@@ -869,9 +874,9 @@
   },
   "EIFFAGE": {
    "periode": "+1y",
-   "bpa": 11.81,
-   "bpa_90j": 12.564,
-   "var": -6.0
+   "bpa": 11.718,
+   "bpa_90j": 12.493,
+   "var": -6.2
   },
   "ALTAREA": {
    "periode": "+1y",
@@ -899,9 +904,9 @@
   },
   "VALO": {
    "periode": "+1y",
-   "bpa": 1.899,
+   "bpa": 1.81,
    "bpa_90j": 2.044,
-   "var": -7.1
+   "var": -11.4
   },
   "FORVIA": {
    "periode": "+1y",
@@ -911,15 +916,15 @@
   },
   "PLUXEE": {
    "periode": "+1y",
-   "bpa": 1.496,
-   "bpa_90j": 1.665,
-   "var": -10.1
+   "bpa": 1.493,
+   "bpa_90j": 1.682,
+   "var": -11.3
   },
   "EDENRED": {
    "periode": "+1y",
-   "bpa": 2.383,
-   "bpa_90j": 2.466,
-   "var": -3.4
+   "bpa": 2.364,
+   "bpa_90j": 2.458,
+   "var": -3.8
   },
   "OPM": {
    "periode": "+1y",
@@ -989,15 +994,15 @@
   },
   "ELIOR": {
    "periode": "+1y",
-   "bpa": 0.359,
-   "bpa_90j": 0.386,
-   "var": -7.2
+   "bpa": 0.365,
+   "bpa_90j": 0.379,
+   "var": -3.7
   },
   "LDLC": {
    "periode": "+1y",
-   "bpa": 1.28,
+   "bpa": 1.72,
    "bpa_90j": 1.28,
-   "var": 0.0
+   "var": 34.4
   },
   "HIPAY": {
    "periode": "+1y",
@@ -1013,9 +1018,9 @@
   },
   "SYENSQO": {
    "periode": "+1y",
-   "bpa": 4.209,
+   "bpa": 4.202,
    "bpa_90j": 4.433,
-   "var": -5.1
+   "var": -5.2
   },
   "IPSEN": {
    "periode": "+1y",
@@ -1025,21 +1030,21 @@
   },
   "REXEL": {
    "periode": "+1y",
-   "bpa": 3.069,
+   "bpa": 3.104,
    "bpa_90j": 2.942,
-   "var": 4.3
+   "var": 5.5
   },
   "FIGEAC": {
    "periode": "+1y",
-   "bpa": 0.757,
+   "bpa": 0.764,
    "bpa_90j": 0.757,
-   "var": 0.0
+   "var": 0.9
   },
   "ICAD": {
    "periode": "+1y",
-   "bpa": 2.765,
-   "bpa_90j": 2.862,
-   "var": -3.4
+   "bpa": 2.762,
+   "bpa_90j": 2.874,
+   "var": -3.9
   },
   "GLEVT": {
    "periode": "+1y",
@@ -1061,9 +1066,9 @@
   },
   "NEXTY": {
    "periode": "+1y",
-   "bpa": 0.04,
+   "bpa": 0.03,
    "bpa_90j": 0.226,
-   "var": -82.3
+   "var": -86.7
   },
   "EMEIS": {
    "periode": "+1y",
@@ -1115,9 +1120,9 @@
   },
   "CDRCK": {
    "periode": "+1y",
-   "bpa": 1.924,
+   "bpa": 1.928,
    "bpa_90j": 1.938,
-   "var": -0.7
+   "var": -0.5
   },
   "ADP": {
    "periode": "+1y",
@@ -1146,8 +1151,8 @@
   "ATE": {
    "periode": "+1y",
    "bpa": 8.704,
-   "bpa_90j": 8.614,
-   "var": 1.0
+   "bpa_90j": 8.446,
+   "var": 3.1
   },
   "ANTIN": {
    "periode": "+1y",
@@ -1157,9 +1162,9 @@
   },
   "ERA": {
    "periode": "+1y",
-   "bpa": 1.075,
+   "bpa": 1.289,
    "bpa_90j": 1.967,
-   "var": -45.4
+   "var": -34.5
   },
   "RF": {
    "periode": "+1y",
@@ -1175,9 +1180,9 @@
   },
   "EXENS": {
    "periode": "+1y",
-   "bpa": 2.44,
+   "bpa": 2.446,
    "bpa_90j": 2.281,
-   "var": 7.0
+   "var": 7.2
   },
   "FDJU": {
    "periode": "+1y",
@@ -1241,27 +1246,27 @@
   },
   "RBT": {
    "periode": "+1y",
-   "bpa": 50.516,
-   "bpa_90j": 50.883,
-   "var": -0.7
+   "bpa": 50.032,
+   "bpa_90j": 50.594,
+   "var": -1.1
   },
   "RUI": {
    "periode": "+1y",
-   "bpa": 3.388,
+   "bpa": 3.36,
    "bpa_90j": 3.357,
-   "var": 0.9
+   "var": 0.1
   },
   "DIM": {
    "periode": "+1y",
-   "bpa": 6.052,
+   "bpa": 6.055,
    "bpa_90j": 5.998,
-   "var": 0.9
+   "var": 1.0
   },
   "SCR": {
    "periode": "+1y",
    "bpa": 4.607,
-   "bpa_90j": 4.571,
-   "var": 0.8
+   "bpa_90j": 4.535,
+   "var": 1.6
   },
   "TE": {
    "periode": "+1y",
@@ -1271,9 +1276,9 @@
   },
   "TFI": {
    "periode": "+1y",
-   "bpa": 0.444,
+   "bpa": 0.446,
    "bpa_90j": 0.519,
-   "var": -14.4
+   "var": -14.0
   },
   "TKO": {
    "periode": "+1y",
@@ -1295,21 +1300,21 @@
   },
   "WKL": {
    "periode": "+1y",
-   "bpa": 6.261,
+   "bpa": 6.269,
    "bpa_90j": 6.186,
-   "var": 1.2
+   "var": 1.3
   },
   "ITX": {
    "periode": "+1y",
    "bpa": 2.37,
-   "bpa_90j": 2.38,
-   "var": -0.4
+   "bpa_90j": 2.366,
+   "var": 0.1
   },
   "AMS": {
    "periode": "+1y",
-   "bpa": 3.92,
-   "bpa_90j": 3.872,
-   "var": 1.2
+   "bpa": 3.924,
+   "bpa_90j": 3.875,
+   "var": 1.3
   },
   "RAA": {
    "periode": "+1y",
@@ -1319,33 +1324,33 @@
   },
   "NEM": {
    "periode": "+1y",
-   "bpa": 2.764,
+   "bpa": 2.765,
    "bpa_90j": 2.91,
    "var": -5.0
   },
   "BEI": {
    "periode": "+1y",
-   "bpa": 3.972,
+   "bpa": 3.965,
    "bpa_90j": 4.041,
-   "var": -1.7
+   "var": -1.9
   },
   "SY1": {
    "periode": "+1y",
-   "bpa": 4.457,
+   "bpa": 4.437,
    "bpa_90j": 4.386,
-   "var": 1.6
+   "var": 1.2
   },
   "MONC": {
    "periode": "+1y",
-   "bpa": 2.483,
-   "bpa_90j": 2.599,
-   "var": -4.5
+   "bpa": 2.404,
+   "bpa_90j": 2.573,
+   "var": -6.5
   },
   "BC": {
    "periode": "+1y",
-   "bpa": 2.66,
-   "bpa_90j": 2.618,
-   "var": 1.6
+   "bpa": 2.649,
+   "bpa_90j": 2.621,
+   "var": 1.0
   },
   "REC": {
    "periode": "+1y",
@@ -1355,93 +1360,93 @@
   },
   "AMP": {
    "periode": "+1y",
-   "bpa": 0.893,
+   "bpa": 0.889,
    "bpa_90j": 0.88,
-   "var": 1.4
+   "var": 1.0
   },
   "KNEBV": {
    "periode": "+1y",
-   "bpa": 2.478,
-   "bpa_90j": 2.468,
-   "var": 0.4
+   "bpa": 2.482,
+   "bpa_90j": 2.463,
+   "var": 0.8
   },
   "UMG": {
    "periode": "+1y",
-   "bpa": 1.101,
+   "bpa": 1.102,
    "bpa_90j": 1.094,
-   "var": 0.6
+   "var": 0.7
   },
   "BESI": {
    "periode": "+1y",
    "bpa": 6.473,
-   "bpa_90j": 6.483,
-   "var": -0.2
+   "bpa_90j": 6.587,
+   "var": -1.7
   },
   "ASM": {
    "periode": "+1y",
-   "bpa": 34.623,
-   "bpa_90j": 30.426,
+   "bpa": 34.92,
+   "bpa_90j": 30.682,
    "var": 13.8
   },
   "MTX": {
    "periode": "+1y",
-   "bpa": 20.739,
+   "bpa": 20.803,
    "bpa_90j": 20.74,
-   "var": -0.0
+   "var": 0.3
   },
   "RHM": {
    "periode": "+1y",
-   "bpa": 46.384,
-   "bpa_90j": 53.679,
+   "bpa": 46.241,
+   "bpa_90j": 53.511,
    "var": -13.6
   },
   "COLO": {
    "periode": "+1y",
-   "bpa": 26.814,
-   "bpa_90j": 28.172,
-   "var": -4.8
+   "bpa": 26.797,
+   "bpa_90j": 28.104,
+   "var": -4.6
   },
   "DSV": {
    "periode": "+1y",
-   "bpa": 78.496,
-   "bpa_90j": 84.393,
-   "var": -7.0
+   "bpa": 78.753,
+   "bpa_90j": 84.312,
+   "var": -6.6
   },
   "NSIS": {
    "periode": "+1y",
-   "bpa": 17.905,
+   "bpa": 18.005,
    "bpa_90j": 17.87,
-   "var": 0.2
+   "var": 0.8
   },
   "ATCO": {
    "periode": "+1y",
-   "bpa": 7.704,
-   "bpa_90j": 7.384,
-   "var": 4.3
+   "bpa": 7.697,
+   "bpa_90j": 7.401,
+   "var": 4.0
   },
   "ASSA": {
    "periode": "+1y",
-   "bpa": 18.667,
-   "bpa_90j": 18.153,
-   "var": 2.8
+   "bpa": 18.768,
+   "bpa_90j": 18.286,
+   "var": 2.6
   },
   "EPI": {
    "periode": "+1y",
-   "bpa": 10.131,
+   "bpa": 10.133,
    "bpa_90j": 9.961,
    "var": 1.7
   },
   "KOG": {
    "periode": "+1y",
-   "bpa": 11.449,
-   "bpa_90j": 11.314,
-   "var": 1.2
+   "bpa": 11.517,
+   "bpa_90j": 11.291,
+   "var": 2.0
   },
   "BVI": {
    "periode": "+1y",
-   "bpa": 1.62,
+   "bpa": 1.607,
    "bpa_90j": 1.629,
-   "var": -0.5
+   "var": -1.3
   },
   "KRI": {
    "periode": "+1y",
@@ -1451,21 +1456,21 @@
   },
   "KBX": {
    "periode": "+1y",
-   "bpa": 5.362,
-   "bpa_90j": 5.415,
-   "var": -1.0
+   "bpa": 5.321,
+   "bpa_90j": 5.427,
+   "var": -2.0
   },
   "G1A": {
    "periode": "+1y",
-   "bpa": 3.834,
+   "bpa": 3.833,
    "bpa_90j": 3.763,
    "var": 1.9
   },
   "EVD": {
    "periode": "+1y",
-   "bpa": 3.704,
+   "bpa": 3.707,
    "bpa_90j": 3.667,
-   "var": 1.0
+   "var": 1.1
   },
   "FPE3": {
    "periode": "+1y",
@@ -1481,9 +1486,15 @@
   },
   "AIXA": {
    "periode": "+1y",
-   "bpa": 1.576,
+   "bpa": 1.577,
    "bpa_90j": 1.356,
-   "var": 16.2
+   "var": 16.3
+  },
+  "IOS": {
+   "periode": "+1y",
+   "bpa": 2.276,
+   "bpa_90j": 2.228,
+   "var": 2.2
   },
   "AOF": {
    "periode": "+1y",
@@ -1511,9 +1522,9 @@
   },
   "BFSA": {
    "periode": "+1y",
-   "bpa": 3.23,
+   "bpa": 3.287,
    "bpa_90j": 2.776,
-   "var": 16.4
+   "var": 18.4
   },
   "ELG": {
    "periode": "+1y",
@@ -1536,14 +1547,14 @@
   "TPRO": {
    "periode": "+1y",
    "bpa": 0.888,
-   "bpa_90j": 0.795,
-   "var": 11.8
+   "bpa_90j": 0.793,
+   "var": 12.0
   },
   "CRL": {
    "periode": "+1y",
-   "bpa": 0.986,
+   "bpa": 0.995,
    "bpa_90j": 0.882,
-   "var": 11.8
+   "var": 12.8
   },
   "TGYM": {
    "periode": "+1y",
@@ -1601,15 +1612,15 @@
   },
   "THEON": {
    "periode": "+1y",
-   "bpa": 1.74,
-   "bpa_90j": 1.739,
-   "var": 0.0
+   "bpa": 1.76,
+   "bpa_90j": 1.748,
+   "var": 0.7
   },
   "LOTB": {
    "periode": "+1y",
-   "bpa": 287.012,
+   "bpa": 288.494,
    "bpa_90j": 281.913,
-   "var": 1.8
+   "var": 2.3
   },
   "JMT": {
    "periode": "+1y",
@@ -1626,8 +1637,8 @@
   "WRT1V": {
    "periode": "+1y",
    "bpa": 1.302,
-   "bpa_90j": 1.305,
-   "var": -0.3
+   "bpa_90j": 1.307,
+   "var": -0.4
   },
   "ORNBV": {
    "periode": "+1y",
@@ -1637,9 +1648,9 @@
   },
   "ALFA": {
    "periode": "+1y",
-   "bpa": 25.476,
+   "bpa": 25.622,
    "bpa_90j": 24.825,
-   "var": 2.6
+   "var": 3.2
   },
   "ADDT": {
    "periode": "+1y",
@@ -1649,9 +1660,9 @@
   },
   "LAGR": {
    "periode": "+1y",
-   "bpa": 8.245,
+   "bpa": 8.268,
    "bpa_90j": 8.042,
-   "var": 2.5
+   "var": 2.8
   },
   "SECT": {
    "periode": "+1y",
@@ -1661,45 +1672,45 @@
   },
   "MYCR": {
    "periode": "+1y",
-   "bpa": 11.639,
+   "bpa": 11.641,
    "bpa_90j": 11.007,
-   "var": 5.7
+   "var": 5.8
   },
   "PNDORA": {
    "periode": "+1y",
-   "bpa": 46.698,
+   "bpa": 46.849,
    "bpa_90j": 48.417,
-   "var": -3.6
+   "var": -3.2
   },
   "NOD": {
    "periode": "+1y",
-   "bpa": 4.619,
-   "bpa_90j": 4.842,
-   "var": -4.6
+   "bpa": 4.637,
+   "bpa_90j": 4.833,
+   "var": -4.1
   },
   "GOOGL": {
    "periode": "+1y",
-   "bpa": 14.888,
-   "bpa_90j": 14.898,
-   "var": -0.1
+   "bpa": 14.883,
+   "bpa_90j": 14.922,
+   "var": -0.3
   },
   "MA": {
    "periode": "+1y",
-   "bpa": 23.197,
+   "bpa": 23.183,
    "bpa_90j": 23.025,
    "var": 0.7
   },
   "AMZN": {
    "periode": "+1y",
-   "bpa": 10.692,
-   "bpa_90j": 10.529,
-   "var": 1.5
+   "bpa": 10.696,
+   "bpa_90j": 10.509,
+   "var": 1.8
   },
   "KO": {
    "periode": "+1y",
-   "bpa": 3.533,
+   "bpa": 3.528,
    "bpa_90j": 3.526,
-   "var": 0.2
+   "var": 0.0
   },
   "MTHHCO": {
    "periode": "+1y",
@@ -1733,9 +1744,9 @@
   },
   "GOFOREHE": {
    "periode": "+1y",
-   "bpa": 0.995,
-   "bpa_90j": 1.005,
-   "var": -1.0
+   "bpa": 1.03,
+   "bpa_90j": 1.015,
+   "var": 1.5
   },
   "GRKHE": {
    "periode": "+1y",
@@ -1787,9 +1798,9 @@
   },
   "AUBPA": {
    "periode": "+1y",
-   "bpa": 4.12,
+   "bpa": 4.31,
    "bpa_90j": 4.075,
-   "var": 1.1
+   "var": 5.8
   },
   "EQSPA": {
    "periode": "+1y",
@@ -1805,15 +1816,15 @@
   },
   "HEMST": {
    "periode": "+1y",
-   "bpa": 4.755,
-   "bpa_90j": 6.531,
-   "var": -27.2
+   "bpa": 4.676,
+   "bpa_90j": 6.15,
+   "var": -24.0
   },
   "LIMEST": {
    "periode": "+1y",
-   "bpa": 11.599,
+   "bpa": 11.602,
    "bpa_90j": 11.535,
-   "var": 0.5
+   "var": 0.6
   },
   "MMGRBST": {
    "periode": "+1y",
@@ -1853,9 +1864,9 @@
   },
   "VRCWA": {
    "periode": "+1y",
-   "bpa": 6.92,
+   "bpa": 6.957,
    "bpa_90j": 6.94,
-   "var": -0.3
+   "var": 0.2
   },
   "BIOGBST": {
    "periode": "+1y",
@@ -1865,9 +1876,9 @@
   },
   "EVOST": {
    "periode": "+1y",
-   "bpa": 6.06,
+   "bpa": 6.078,
    "bpa_90j": 6.126,
-   "var": -1.1
+   "var": -0.8
   },
   "NORBTOL": {
    "periode": "+1y",
@@ -1877,9 +1888,9 @@
   },
   "HMSST": {
    "periode": "+1y",
-   "bpa": 18.492,
+   "bpa": 18.81,
    "bpa_90j": 18.083,
-   "var": 2.3
+   "var": 4.0
   },
   "BETSBST": {
    "periode": "+1y",
@@ -1889,7 +1900,7 @@
   },
   "CAMXST": {
    "periode": "+1y",
-   "bpa": 21.173,
+   "bpa": 21.178,
    "bpa_90j": 21.431,
    "var": -1.2
   },
@@ -1955,9 +1966,9 @@
   },
   "RYAIR": {
    "periode": "+1y",
-   "bpa": 1.517,
-   "bpa_90j": 1.861,
-   "var": -18.5
+   "bpa": 1.601,
+   "bpa_90j": 1.82,
+   "var": -12.0
   },
   "TREMC": {
    "periode": "+1y",
@@ -1991,15 +2002,15 @@
   },
   "AQST": {
    "periode": "+1y",
-   "bpa": 10.169,
+   "bpa": 10.402,
    "bpa_90j": 9.47,
-   "var": 7.4
+   "var": 9.8
   },
   "ARCADAS": {
    "periode": "+1y",
-   "bpa": 3.625,
+   "bpa": 3.645,
    "bpa_90j": 3.693,
-   "var": -1.8
+   "var": -1.3
   },
   "ARTMC": {
    "periode": "+1y",
@@ -2022,8 +2033,8 @@
   "AXFOST": {
    "periode": "+1y",
    "bpa": 13.05,
-   "bpa_90j": 13.046,
-   "var": 0.0
+   "bpa_90j": 13.031,
+   "var": 0.1
   },
   "BDXWA": {
    "periode": "+1y",
@@ -2033,9 +2044,15 @@
   },
   "BFTWA": {
    "periode": "+1y",
-   "bpa": 300.253,
-   "bpa_90j": 302.61,
-   "var": -0.8
+   "bpa": 308.538,
+   "bpa_90j": 293.058,
+   "var": 5.3
+  },
+  "BOHUSOL": {
+   "periode": "+1y",
+   "bpa": 3.655,
+   "bpa_90j": 3.575,
+   "var": 2.2
   },
   "CENPA": {
    "periode": "+1y",
@@ -2051,15 +2068,15 @@
   },
   "DIAWA": {
    "periode": "+1y",
-   "bpa": 9.314,
-   "bpa_90j": 10.201,
-   "var": -8.7
+   "bpa": 9.2,
+   "bpa_90j": 10.098,
+   "var": -8.9
   },
   "DIEBR": {
    "periode": "+1y",
-   "bpa": 15.385,
-   "bpa_90j": 15.344,
-   "var": 0.3
+   "bpa": 15.331,
+   "bpa_90j": 15.337,
+   "var": -0.0
   },
   "EINDE": {
    "periode": "+1y",
@@ -2069,9 +2086,9 @@
   },
   "EPROL": {
    "periode": "+1y",
-   "bpa": 6.564,
-   "bpa_90j": 6.91,
-   "var": -5.0
+   "bpa": 6.569,
+   "bpa_90j": 6.846,
+   "var": -4.0
   },
   "EPROBST": {
    "periode": "+1y",
@@ -2093,21 +2110,21 @@
   },
   "GBFDE": {
    "periode": "+1y",
-   "bpa": 5.43,
-   "bpa_90j": 6.992,
-   "var": -22.3
+   "bpa": 5.068,
+   "bpa_90j": 6.726,
+   "var": -24.6
   },
   "HACKST": {
    "periode": "+1y",
-   "bpa": 0.723,
+   "bpa": 0.717,
    "bpa_90j": 0.861,
-   "var": -16.0
+   "var": -16.8
   },
   "HAGDE": {
    "periode": "+1y",
-   "bpa": 2.557,
+   "bpa": 2.569,
    "bpa_90j": 2.486,
-   "var": 2.8
+   "var": 3.3
   },
   "IEGMI": {
    "periode": "+1y",
@@ -2148,8 +2165,8 @@
   "KRXIR": {
    "periode": "+1y",
    "bpa": 5.839,
-   "bpa_90j": 5.401,
-   "var": 8.1
+   "bpa_90j": 5.406,
+   "var": 8.0
   },
   "LIFCOBST": {
    "periode": "+1y",
@@ -2159,9 +2176,9 @@
   },
   "LPPWA": {
    "periode": "+1y",
-   "bpa": 1745.229,
+   "bpa": 1755.019,
    "bpa_90j": 1581.914,
-   "var": 10.3
+   "var": 10.9
   },
   "MBBDE": {
    "periode": "+1y",
@@ -2195,9 +2212,9 @@
   },
   "OROXMI": {
    "periode": "+1y",
-   "bpa": 1.365,
-   "bpa_90j": 1.499,
-   "var": -9.0
+   "bpa": 1.267,
+   "bpa_90j": 1.482,
+   "var": -14.5
   },
   "PENOL": {
    "periode": "+1y",
@@ -2243,15 +2260,15 @@
   },
   "TUI1DE": {
    "periode": "+1y",
-   "bpa": 1.498,
+   "bpa": 1.483,
    "bpa_90j": 1.588,
-   "var": -5.7
+   "var": -6.6
   },
   "VOSDE": {
    "periode": "+1y",
    "bpa": 3.347,
-   "bpa_90j": 4.166,
-   "var": -19.7
+   "bpa_90j": 4.153,
+   "var": -19.4
   },
   "VUPA": {
    "periode": "+1y",
@@ -2261,9 +2278,9 @@
   },
   "ZABWA": {
    "periode": "+1y",
-   "bpa": 1.573,
-   "bpa_90j": 1.563,
-   "var": 0.6
+   "bpa": 1.563,
+   "bpa_90j": 1.571,
+   "var": -0.5
   },
   "ABNB": {
    "periode": "+1y",
@@ -2273,9 +2290,9 @@
   },
   "ADBE": {
    "periode": "+1y",
-   "bpa": 30.88,
-   "bpa_90j": 31.42,
-   "var": -1.7
+   "bpa": 30.806,
+   "bpa_90j": 31.381,
+   "var": -1.8
   },
   "ADP2": {
    "periode": "+1y",
@@ -2285,9 +2302,9 @@
   },
   "AMAT": {
    "periode": "+1y",
-   "bpa": 24.937,
+   "bpa": 24.795,
    "bpa_90j": 23.596,
-   "var": 5.7
+   "var": 5.1
   },
   "AVGO": {
    "periode": "+1y",
@@ -2298,20 +2315,20 @@
   "CDNS": {
    "periode": "+1y",
    "bpa": 9.859,
-   "bpa_90j": 9.544,
+   "bpa_90j": 9.545,
    "var": 3.3
   },
   "CHKP": {
    "periode": "+1y",
-   "bpa": 11.029,
+   "bpa": 11.031,
    "bpa_90j": 11.289,
    "var": -2.3
   },
   "COST": {
    "periode": "+1y",
-   "bpa": 25.054,
-   "bpa_90j": 24.908,
-   "var": 0.6
+   "bpa": 24.948,
+   "bpa_90j": 24.877,
+   "var": 0.3
   },
   "CSCO": {
    "periode": "+1y",
@@ -2321,21 +2338,21 @@
   },
   "CTAS": {
    "periode": "+1y",
-   "bpa": 6.165,
+   "bpa": 6.254,
    "bpa_90j": 6.116,
-   "var": 0.8
+   "var": 2.3
   },
   "EBAY": {
    "periode": "+1y",
    "bpa": 6.888,
-   "bpa_90j": 6.733,
-   "var": 2.3
+   "bpa_90j": 6.721,
+   "var": 2.5
   },
   "EXEL": {
    "periode": "+1y",
-   "bpa": 4.274,
+   "bpa": 4.292,
    "bpa_90j": 4.261,
-   "var": 0.3
+   "var": 0.7
   },
   "FAST": {
    "periode": "+1y",
@@ -2357,21 +2374,21 @@
   },
   "INCY": {
    "periode": "+1y",
-   "bpa": 8.662,
+   "bpa": 8.641,
    "bpa_90j": 8.829,
-   "var": -1.9
+   "var": -2.1
   },
   "JKHY": {
    "periode": "+1y",
    "bpa": 7.987,
-   "bpa_90j": 7.832,
-   "var": 2.0
+   "bpa_90j": 7.826,
+   "var": 2.1
   },
   "KLAC": {
    "periode": "+1y",
-   "bpa": 7.092,
+   "bpa": 7.049,
    "bpa_90j": 6.705,
-   "var": 5.8
+   "var": 5.1
   },
   "KSPI": {
    "periode": "+1y",
@@ -2381,105 +2398,105 @@
   },
   "LECO": {
    "periode": "+1y",
-   "bpa": 12.824,
+   "bpa": 12.816,
    "bpa_90j": 12.515,
-   "var": 2.5
+   "var": 2.4
   },
   "LRCX": {
    "periode": "+1y",
-   "bpa": 12.213,
+   "bpa": 12.162,
    "bpa_90j": 11.652,
-   "var": 4.8
+   "var": 4.4
   },
   "MANH": {
    "periode": "+1y",
-   "bpa": 6.174,
-   "bpa_90j": 6.136,
-   "var": 0.6
+   "bpa": 6.177,
+   "bpa_90j": 6.146,
+   "var": 0.5
   },
   "MELI": {
    "periode": "+1y",
    "bpa": 51.629,
-   "bpa_90j": 56.074,
-   "var": -7.9
+   "bpa_90j": 55.768,
+   "var": -7.4
   },
   "META": {
    "periode": "+1y",
-   "bpa": 33.73,
-   "bpa_90j": 33.907,
-   "var": -0.5
+   "bpa": 33.709,
+   "bpa_90j": 33.836,
+   "var": -0.4
   },
   "MNST": {
    "periode": "+1y",
-   "bpa": 1.28,
+   "bpa": 1.279,
    "bpa_90j": 1.309,
    "var": -2.3
   },
   "NFLX": {
    "periode": "+1y",
-   "bpa": 3.758,
+   "bpa": 3.756,
    "bpa_90j": 3.816,
-   "var": -1.5
+   "var": -1.6
   },
   "NVDA": {
    "periode": "+1y",
-   "bpa": 16.652,
-   "bpa_90j": 15.568,
-   "var": 7.0
+   "bpa": 16.622,
+   "bpa_90j": 15.683,
+   "var": 6.0
   },
   "ORLY": {
    "periode": "+1y",
-   "bpa": 3.672,
+   "bpa": 3.673,
    "bpa_90j": 3.649,
    "var": 0.6
   },
   "PAYX": {
    "periode": "+1y",
-   "bpa": 6.386,
-   "bpa_90j": 6.391,
-   "var": -0.1
+   "bpa": 6.383,
+   "bpa_90j": 6.394,
+   "var": -0.2
   },
   "PDD": {
    "periode": "+1y",
    "bpa": 84.24,
-   "bpa_90j": 83.265,
-   "var": 1.2
+   "bpa_90j": 83.165,
+   "var": 1.3
   },
   "REGN": {
    "periode": "+1y",
-   "bpa": 62.254,
+   "bpa": 62.559,
    "bpa_90j": 50.385,
-   "var": 23.6
+   "var": 24.2
   },
   "ROST": {
    "periode": "+1y",
    "bpa": 8.973,
-   "bpa_90j": 8.912,
+   "bpa_90j": 8.913,
    "var": 0.7
   },
   "STRL": {
    "periode": "+1y",
-   "bpa": 27.903,
-   "bpa_90j": 25.279,
-   "var": 10.4
+   "bpa": 27.482,
+   "bpa_90j": 25.396,
+   "var": 8.2
   },
   "TXRH": {
    "periode": "+1y",
-   "bpa": 7.398,
-   "bpa_90j": 7.79,
+   "bpa": 7.405,
+   "bpa_90j": 7.794,
    "var": -5.0
   },
   "ULTA": {
    "periode": "+1y",
-   "bpa": 32.429,
-   "bpa_90j": 31.958,
-   "var": 1.5
+   "bpa": 32.443,
+   "bpa_90j": 31.987,
+   "var": 1.4
   },
   "UTHR": {
    "periode": "+1y",
-   "bpa": 29.731,
+   "bpa": 29.529,
    "bpa_90j": 28.693,
-   "var": 3.6
+   "var": 2.9
   },
   "VRSK": {
    "periode": "+1y",
@@ -2495,33 +2512,33 @@
   },
   "ANET": {
    "periode": "+1y",
-   "bpa": 6.037,
+   "bpa": 6.066,
    "bpa_90j": 5.16,
-   "var": 17.0
+   "var": 17.5
   },
   "APH": {
    "periode": "+1y",
-   "bpa": 3.665,
-   "bpa_90j": 3.239,
-   "var": 13.1
+   "bpa": 3.67,
+   "bpa_90j": 3.274,
+   "var": 12.1
   },
   "CAT": {
    "periode": "+1y",
-   "bpa": 32.146,
+   "bpa": 32.19,
    "bpa_90j": 32.377,
-   "var": -0.7
+   "var": -0.6
   },
   "CL": {
    "periode": "+1y",
-   "bpa": 4.1,
+   "bpa": 4.087,
    "bpa_90j": 4.108,
-   "var": -0.2
+   "var": -0.5
   },
   "CMG": {
    "periode": "+1y",
-   "bpa": 1.327,
+   "bpa": 1.323,
    "bpa_90j": 1.37,
-   "var": -3.2
+   "var": -3.5
   },
   "DCI": {
    "periode": "+1y",
@@ -2531,27 +2548,27 @@
   },
   "DECK": {
    "periode": "+1y",
-   "bpa": 8.111,
+   "bpa": 8.096,
    "bpa_90j": 8.351,
-   "var": -2.9
+   "var": -3.1
   },
   "DELL": {
    "periode": "+1y",
-   "bpa": 30.49,
+   "bpa": 30.595,
    "bpa_90j": 24.664,
-   "var": 23.6
+   "var": 24.0
   },
   "EME": {
    "periode": "+1y",
    "bpa": 41.063,
-   "bpa_90j": 36.745,
-   "var": 11.8
+   "bpa_90j": 36.749,
+   "var": 11.7
   },
   "FIX": {
    "periode": "+1y",
-   "bpa": 67.184,
+   "bpa": 67.313,
    "bpa_90j": 60.178,
-   "var": 11.6
+   "var": 11.9
   },
   "GRMN": {
    "periode": "+1y",
@@ -2561,45 +2578,45 @@
   },
   "GWW": {
    "periode": "+1y",
-   "bpa": 52.18,
+   "bpa": 52.232,
    "bpa_90j": 51.044,
-   "var": 2.2
+   "var": 2.3
   },
   "HAL": {
    "periode": "+1y",
-   "bpa": 2.935,
+   "bpa": 2.942,
    "bpa_90j": 2.905,
-   "var": 1.0
+   "var": 1.3
   },
   "HSY": {
    "periode": "+1y",
-   "bpa": 9.45,
+   "bpa": 9.445,
    "bpa_90j": 9.868,
-   "var": -4.2
+   "var": -4.3
   },
   "HUBB": {
    "periode": "+1y",
-   "bpa": 23.025,
+   "bpa": 23.062,
    "bpa_90j": 22.913,
-   "var": 0.5
+   "var": 0.6
   },
   "ITT": {
    "periode": "+1y",
-   "bpa": 9.951,
+   "bpa": 9.968,
    "bpa_90j": 9.605,
-   "var": 3.6
+   "var": 3.8
   },
   "MRK": {
    "periode": "+1y",
-   "bpa": 8.921,
+   "bpa": 8.869,
    "bpa_90j": 9.551,
-   "var": -6.6
+   "var": -7.1
   },
   "PAYC": {
    "periode": "+1y",
-   "bpa": 15.128,
-   "bpa_90j": 13.847,
-   "var": 9.2
+   "bpa": 15.129,
+   "bpa_90j": 13.95,
+   "var": 8.4
   },
   "RL": {
    "periode": "+1y",
@@ -2609,21 +2626,21 @@
   },
   "RMD": {
    "periode": "+1y",
-   "bpa": 13.244,
-   "bpa_90j": 13.212,
-   "var": 0.2
+   "bpa": 13.247,
+   "bpa_90j": 13.232,
+   "var": 0.1
   },
   "ROL": {
    "periode": "+1y",
-   "bpa": 1.231,
+   "bpa": 1.232,
    "bpa_90j": 1.301,
    "var": -5.3
   },
   "SCCO": {
    "periode": "+1y",
-   "bpa": 7.39,
+   "bpa": 7.414,
    "bpa_90j": 7.2,
-   "var": 2.6
+   "var": 3.0
   },
   "TJX": {
    "periode": "+1y",
@@ -2657,39 +2674,39 @@
   },
   "ABBNSW": {
    "periode": "+1y",
-   "bpa": 3.686,
+   "bpa": 3.659,
    "bpa_90j": 3.576,
-   "var": 3.1
+   "var": 2.3
   },
   "ABEV": {
    "periode": "+1y",
-   "bpa": 0.202,
-   "bpa_90j": 0.214,
-   "var": -5.7
+   "bpa": 0.201,
+   "bpa_90j": 0.215,
+   "var": -6.2
   },
   "ACM": {
    "periode": "+1y",
-   "bpa": 7.084,
+   "bpa": 7.081,
    "bpa_90j": 7.006,
    "var": 1.1
   },
   "ACN": {
    "periode": "+1y",
-   "bpa": 15.865,
-   "bpa_90j": 15.781,
-   "var": 0.5
+   "bpa": 15.664,
+   "bpa_90j": 15.773,
+   "var": -0.7
   },
   "ALLE": {
    "periode": "+1y",
-   "bpa": 10.111,
+   "bpa": 10.134,
    "bpa_90j": 9.774,
-   "var": 3.4
+   "var": 3.7
   },
   "AME": {
    "periode": "+1y",
-   "bpa": 9.667,
+   "bpa": 9.682,
    "bpa_90j": 9.527,
-   "var": 1.5
+   "var": 1.6
   },
   "ANF": {
    "periode": "+1y",
@@ -2699,8 +2716,8 @@
   },
   "ARM": {
    "periode": "+1y",
-   "bpa": 3.094,
-   "bpa_90j": 3.064,
+   "bpa": 3.093,
+   "bpa_90j": 3.063,
    "var": 1.0
   },
   "AZN": {
@@ -2711,21 +2728,21 @@
   },
   "BHP": {
    "periode": "+1y",
-   "bpa": 4.665,
+   "bpa": 4.816,
    "bpa_90j": 4.683,
-   "var": -0.4
+   "var": 2.8
   },
   "BKNG": {
    "periode": "+1y",
    "bpa": 12.252,
-   "bpa_90j": 12.377,
+   "bpa_90j": 12.375,
    "var": -1.0
   },
   "BKR": {
    "periode": "+1y",
-   "bpa": 2.806,
-   "bpa_90j": 3.114,
-   "var": -9.9
+   "bpa": 2.839,
+   "bpa_90j": 3.111,
+   "var": -8.8
   },
   "BOX": {
    "periode": "+1y",
@@ -2741,9 +2758,9 @@
   },
   "CHD": {
    "periode": "+1y",
-   "bpa": 4.054,
+   "bpa": 4.056,
    "bpa_90j": 4.04,
-   "var": 0.3
+   "var": 0.4
   },
   "CHE": {
    "periode": "+1y",
@@ -2759,9 +2776,9 @@
   },
   "CNM": {
    "periode": "+1y",
-   "bpa": 3.331,
-   "bpa_90j": 3.496,
-   "var": -4.7
+   "bpa": 3.325,
+   "bpa_90j": 3.502,
+   "var": -5.0
   },
   "CVLT": {
    "periode": "+1y",
@@ -2777,9 +2794,9 @@
   },
   "DOCS": {
    "periode": "+1y",
-   "bpa": 1.55,
+   "bpa": 1.557,
    "bpa_90j": 1.549,
-   "var": 0.1
+   "var": 0.5
   },
   "DSGX": {
    "periode": "+1y",
@@ -2789,9 +2806,9 @@
   },
   "EAT": {
    "periode": "+1y",
-   "bpa": 14.933,
-   "bpa_90j": 14.586,
-   "var": 2.4
+   "bpa": 14.931,
+   "bpa_90j": 14.592,
+   "var": 2.3
   },
   "EPAM": {
    "periode": "+1y",
@@ -2801,9 +2818,9 @@
   },
   "ETN": {
    "periode": "+1y",
-   "bpa": 16.466,
-   "bpa_90j": 16.133,
-   "var": 2.1
+   "bpa": 16.36,
+   "bpa_90j": 16.134,
+   "var": 1.4
   },
   "EXLS": {
    "periode": "+1y",
@@ -2820,20 +2837,20 @@
   "FTI": {
    "periode": "+1y",
    "bpa": 3.803,
-   "bpa_90j": 3.599,
+   "bpa_90j": 3.597,
    "var": 5.7
   },
   "FTNT": {
    "periode": "+1y",
-   "bpa": 3.901,
+   "bpa": 3.904,
    "bpa_90j": 3.776,
-   "var": 3.3
+   "var": 3.4
   },
   "G": {
    "periode": "+1y",
-   "bpa": 4.53,
+   "bpa": 4.525,
    "bpa_90j": 4.514,
-   "var": 0.4
+   "var": 0.2
   },
   "GD": {
    "periode": "+1y",
@@ -2849,27 +2866,27 @@
   },
   "GEHC": {
    "periode": "+1y",
-   "bpa": 5.5,
+   "bpa": 5.495,
    "bpa_90j": 5.41,
-   "var": 1.7
+   "var": 1.6
   },
   "GIB": {
    "periode": "+1y",
-   "bpa": 10.606,
+   "bpa": 10.646,
    "bpa_90j": 10.535,
-   "var": 0.7
+   "var": 1.1
   },
   "HEI": {
    "periode": "+1y",
-   "bpa": 7.237,
-   "bpa_90j": 7.199,
-   "var": 0.5
+   "bpa": 8.316,
+   "bpa_90j": 8.171,
+   "var": 1.8
   },
   "HONA": {
    "periode": "+1y",
-   "bpa": 8.687,
-   "bpa_90j": 9.076,
-   "var": -4.3
+   "bpa": 8.646,
+   "bpa_90j": 9.069,
+   "var": -4.7
   },
   "HRB": {
    "periode": "+1y",
@@ -2879,9 +2896,9 @@
   },
   "HWM": {
    "periode": "+1y",
-   "bpa": 6.647,
-   "bpa_90j": 6.445,
-   "var": 3.1
+   "bpa": 6.663,
+   "bpa_90j": 6.458,
+   "var": 3.2
   },
   "IDCC": {
    "periode": "+1y",
@@ -2904,7 +2921,7 @@
   "INTU": {
    "periode": "+1y",
    "bpa": 25.901,
-   "bpa_90j": 26.999,
+   "bpa_90j": 27.019,
    "var": -4.1
   },
   "LAUR": {
@@ -2915,15 +2932,15 @@
   },
   "LDOS": {
    "periode": "+1y",
-   "bpa": 11.783,
+   "bpa": 11.771,
    "bpa_90j": 12.75,
-   "var": -7.6
+   "var": -7.7
   },
   "LMT": {
    "periode": "+1y",
    "bpa": 33.336,
-   "bpa_90j": 32.727,
-   "var": 1.9
+   "bpa_90j": 32.756,
+   "var": 1.8
   },
   "LNTH": {
    "periode": "+1y",
@@ -2933,9 +2950,9 @@
   },
   "LYV": {
    "periode": "+1y",
-   "bpa": 1.883,
+   "bpa": 1.896,
    "bpa_90j": 1.888,
-   "var": -0.3
+   "var": 0.4
   },
   "MSA": {
    "periode": "+1y",
@@ -2951,8 +2968,8 @@
   },
   "NTES": {
    "periode": "+1y",
-   "bpa": 68.474,
-   "bpa_90j": 72.162,
+   "bpa": 68.433,
+   "bpa_90j": 72.136,
    "var": -5.1
   },
   "NVMI": {
@@ -2969,21 +2986,21 @@
   },
   "NXT": {
    "periode": "+1y",
-   "bpa": 5.464,
+   "bpa": 5.361,
    "bpa_90j": 5.777,
-   "var": -5.4
+   "var": -7.2
   },
   "NYT": {
    "periode": "+1y",
-   "bpa": 3.148,
-   "bpa_90j": 3.123,
+   "bpa": 3.167,
+   "bpa_90j": 3.14,
    "var": 0.8
   },
   "PANW": {
    "periode": "+1y",
-   "bpa": 2.159,
-   "bpa_90j": 2.223,
-   "var": -2.9
+   "bpa": 2.161,
+   "bpa_90j": 2.211,
+   "var": -2.2
   },
   "PCTY": {
    "periode": "+1y",
@@ -2993,9 +3010,9 @@
   },
   "PH": {
    "periode": "+1y",
-   "bpa": 41.324,
-   "bpa_90j": 39.239,
-   "var": 5.3
+   "bpa": 41.349,
+   "bpa_90j": 39.397,
+   "var": 5.0
   },
   "POWL": {
    "periode": "+1y",
@@ -3011,9 +3028,9 @@
   },
   "RELX": {
    "periode": "+1y",
-   "bpa": 2.094,
+   "bpa": 2.07,
    "bpa_90j": 2.165,
-   "var": -3.3
+   "var": -4.4
   },
   "RMBS": {
    "periode": "+1y",
@@ -3035,9 +3052,9 @@
   },
   "SLB": {
    "periode": "+1y",
-   "bpa": 3.067,
+   "bpa": 3.065,
    "bpa_90j": 3.198,
-   "var": -4.1
+   "var": -4.2
   },
   "SSD": {
    "periode": "+1y",
@@ -3047,9 +3064,9 @@
   },
   "STX": {
    "periode": "+1y",
-   "bpa": 64.193,
+   "bpa": 64.691,
    "bpa_90j": 55.371,
-   "var": 15.9
+   "var": 16.8
   },
   "THC": {
    "periode": "+1y",
@@ -3059,51 +3076,51 @@
   },
   "TT": {
    "periode": "+1y",
-   "bpa": 17.746,
+   "bpa": 17.74,
    "bpa_90j": 17.527,
    "var": 1.2
   },
   "TTEK": {
    "periode": "+1y",
-   "bpa": 1.884,
+   "bpa": 1.902,
    "bpa_90j": 1.88,
-   "var": 0.2
+   "var": 1.2
   },
   "UNH": {
    "periode": "+1y",
-   "bpa": 23.459,
-   "bpa_90j": 22.435,
+   "bpa": 23.646,
+   "bpa_90j": 22.61,
    "var": 4.6
   },
   "VRSN": {
    "periode": "+1y",
    "bpa": 10.892,
-   "bpa_90j": 10.772,
-   "var": 1.1
+   "bpa_90j": 10.862,
+   "var": 0.3
   },
   "VRT": {
    "periode": "+1y",
-   "bpa": 9.913,
+   "bpa": 9.929,
    "bpa_90j": 9.122,
-   "var": 8.7
+   "var": 8.8
   },
   "WFRD": {
    "periode": "+1y",
-   "bpa": 6.696,
+   "bpa": 6.812,
    "bpa_90j": 7.059,
-   "var": -5.1
+   "var": -3.5
   },
   "WMT": {
    "periode": "+1y",
    "bpa": 3.227,
-   "bpa_90j": 3.231,
+   "bpa_90j": 3.23,
    "var": -0.1
   },
   "WSE": {
    "periode": "+1y",
-   "bpa": 0.697,
-   "bpa_90j": 0.696,
-   "var": 0.1
+   "bpa": 0.703,
+   "bpa_90j": 0.699,
+   "var": 0.5
   },
   "WWD": {
    "periode": "+1y",
@@ -3113,9 +3130,9 @@
   },
   "ACLNSW": {
    "periode": "+1y",
-   "bpa": 3.484,
-   "bpa_90j": 3.484,
-   "var": 0.0
+   "bpa": 3.489,
+   "bpa_90j": 3.503,
+   "var": -0.4
   },
   "ALSNSW": {
    "periode": "+1y",
@@ -3125,9 +3142,9 @@
   },
   "ARYNSW": {
    "periode": "+1y",
-   "bpa": 4.645,
-   "bpa_90j": 5.316,
-   "var": -12.6
+   "bpa": 4.551,
+   "bpa_90j": 5.12,
+   "var": -11.1
   },
   "BCHNSW": {
    "periode": "+1y",
@@ -3143,9 +3160,9 @@
   },
   "CFRSW": {
    "periode": "+1y",
-   "bpa": 8.766,
-   "bpa_90j": 8.557,
-   "var": 2.4
+   "bpa": 8.765,
+   "bpa_90j": 8.537,
+   "var": 2.7
   },
   "EMMNSW": {
    "periode": "+1y",
@@ -3162,12 +3179,12 @@
   "SUNSW": {
    "periode": "+1y",
    "bpa": 10.928,
-   "bpa_90j": 10.87,
-   "var": 0.5
+   "bpa_90j": 10.765,
+   "var": 1.5
   },
   "TEMNSW": {
    "periode": "+1y",
-   "bpa": 5.211,
+   "bpa": 5.21,
    "bpa_90j": 5.128,
    "var": 1.6
   },
@@ -3179,39 +3196,39 @@
   },
   "EXPE": {
    "periode": "+1y",
-   "bpa": 24.892,
-   "bpa_90j": 24.38,
-   "var": 2.1
+   "bpa": 24.9,
+   "bpa_90j": 24.433,
+   "var": 1.9
   },
   "MEDP": {
    "periode": "+1y",
-   "bpa": 19.864,
+   "bpa": 19.821,
    "bpa_90j": 19.31,
-   "var": 2.9
+   "var": 2.6
   },
   "COR": {
    "periode": "+1y",
-   "bpa": 21.693,
+   "bpa": 21.703,
    "bpa_90j": 22.055,
    "var": -1.6
   },
   "GDDY": {
    "periode": "+1y",
-   "bpa": 9.253,
+   "bpa": 9.34,
    "bpa_90j": 9.192,
-   "var": 0.7
+   "var": 1.6
   },
   "IT": {
    "periode": "+1y",
-   "bpa": 16.637,
+   "bpa": 16.615,
    "bpa_90j": 16.368,
-   "var": 1.6
+   "var": 1.5
   },
   "MCK": {
    "periode": "+1y",
    "bpa": 52.555,
-   "bpa_90j": 50.557,
-   "var": 4.0
+   "bpa_90j": 50.566,
+   "var": 3.9
   },
   "CAH": {
    "periode": "+1y",
@@ -3227,33 +3244,33 @@
   },
   "PYPL": {
    "periode": "+1y",
-   "bpa": 5.905,
+   "bpa": 5.899,
    "bpa_90j": 5.785,
-   "var": 2.1
+   "var": 2.0
   },
   "FDS": {
    "periode": "+1y",
-   "bpa": 21.747,
+   "bpa": 21.794,
    "bpa_90j": 21.954,
-   "var": -0.9
+   "var": -0.7
   },
   "MCO": {
    "periode": "+1y",
-   "bpa": 18.578,
-   "bpa_90j": 18.895,
+   "bpa": 18.576,
+   "bpa_90j": 18.889,
    "var": -1.7
   },
   "V": {
    "periode": "+1y",
-   "bpa": 17.149,
+   "bpa": 17.151,
    "bpa_90j": 17.038,
-   "var": 0.6
+   "var": 0.7
   },
   "AON": {
    "periode": "+1y",
-   "bpa": 20.194,
-   "bpa_90j": 20.341,
-   "var": -0.7
+   "bpa": 20.176,
+   "bpa_90j": 20.251,
+   "var": -0.4
   },
   "ASR": {
    "periode": "+1y",
@@ -3265,13 +3282,13 @@
    "periode": "+1y",
    "bpa": 13.243,
    "bpa_90j": 12.926,
-   "var": 2.5
+   "var": 2.4
   },
   "IBP": {
    "periode": "+1y",
-   "bpa": 10.505,
-   "bpa_90j": 11.391,
-   "var": -7.8
+   "bpa": 10.515,
+   "bpa_90j": 11.412,
+   "var": -7.9
   },
   "MORN": {
    "periode": "+1y",
@@ -3293,9 +3310,9 @@
   },
   "SESMI": {
    "periode": "+1y",
-   "bpa": 8.532,
-   "bpa_90j": 8.427,
-   "var": 1.3
+   "bpa": 8.49,
+   "bpa_90j": 8.532,
+   "var": -0.5
   },
   "DB1DE": {
    "periode": "+1y",
@@ -3312,14 +3329,14 @@
   "AAPL": {
    "periode": "+1y",
    "bpa": 10.599,
-   "bpa_90j": 10.823,
-   "var": -2.1
+   "bpa_90j": 10.835,
+   "var": -2.2
   },
   "QCOM": {
    "periode": "+1y",
    "bpa": 12.143,
-   "bpa_90j": 13.006,
-   "var": -6.6
+   "bpa_90j": 12.954,
+   "var": -6.3
   },
   "ATAT": {
    "periode": "+1y",
@@ -3329,9 +3346,9 @@
   },
   "TEL": {
    "periode": "+1y",
-   "bpa": 15.146,
-   "bpa_90j": 14.38,
-   "var": 5.3
+   "bpa": 15.185,
+   "bpa_90j": 14.389,
+   "var": 5.5
   },
   "WHD": {
    "periode": "+1y",
@@ -3365,9 +3382,9 @@
   },
   "NKTCO": {
    "periode": "+1y",
-   "bpa": 5.695,
+   "bpa": 5.72,
    "bpa_90j": 5.378,
-   "var": 5.9
+   "var": 6.4
   },
   "PTC": {
    "periode": "+1y",
@@ -3398,6 +3415,12 @@
    "bpa": 13.16,
    "bpa_90j": 12.51,
    "var": 5.2
+  },
+  "DISMI": {
+   "periode": "+1y",
+   "bpa": 1.155,
+   "bpa_90j": 0.62,
+   "var": 86.2
   }
  },
  "ecart_hist": {
