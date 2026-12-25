@@ -1935,5 +1935,8 @@
 "MIDE.VI": "siege hors UE/EEE (China) : non eligible PEA",
 "HLE.VI": "doublon (autre cotation, ou deja dans le screener)",
 "LAES.PA": "siege hors UE/EEE (Switzerland) : non eligible PEA",
-"XE3.DE": "siege hors UE/EEE (United Kingdom) : non eligible PEA"
+"XE3.DE": "siege hors UE/EEE (United Kingdom) : non eligible PEA",
+"AEN2.VI": "doublon (autre cotation, ou deja dans le screener)",
+"VOLCAR-B.ST": "doublon (autre cotation, ou deja dans le screener)",
+"WTRS.VI": "siege hors UE/EEE (United States) : non eligible PEA"
 }
