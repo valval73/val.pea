@@ -1938,5 +1938,9 @@
 "XE3.DE": "siege hors UE/EEE (United Kingdom) : non eligible PEA",
 "AEN2.VI": "doublon (autre cotation, ou deja dans le screener)",
 "VOLCAR-B.ST": "doublon (autre cotation, ou deja dans le screener)",
-"WTRS.VI": "siege hors UE/EEE (United States) : non eligible PEA"
+"WTRS.VI": "siege hors UE/EEE (United States) : non eligible PEA",
+"1FW2.VI": "siege hors UE/EEE (China) : non eligible PEA",
+"9MD.VI": "siege hors UE/EEE (China) : non eligible PEA",
+"APOG.VI": "siege hors UE/EEE (United States) : non eligible PEA",
+"OBB.DE": "siege hors UE/EEE (United States) : non eligible PEA"
 }
